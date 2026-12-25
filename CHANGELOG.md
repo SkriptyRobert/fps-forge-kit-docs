@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.0.1...v1.1.0) (2026-12-25)
+
+### New
+
+* add the product video, licences and contact ([348e9aa](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/348e9aabb246014cd3c4693ada4bce5ca2761c02))
+
 ## [1.0.1](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.0.0...v1.0.1) (2026-12-25)
 
 ### Fixed
