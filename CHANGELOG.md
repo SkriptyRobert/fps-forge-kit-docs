@@ -1,3 +1,9 @@
+## [1.4.1](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.4.0...v1.4.1) (2026-12-25)
+
+### Documentation
+
+* show the kit changelog on the site ([48d5442](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/48d54424df21ff703c174d90c6404ac8ff0b74f0))
+
 ## [1.4.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.3.1...v1.4.0) (2026-12-25)
 
 ### New
