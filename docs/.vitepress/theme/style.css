@@ -24,3 +24,6 @@
   .VPHero .image { flex: 1.25; margin: 0 !important; }
 }
 .vp-doc video.promo { display: block; width: 100%; max-width: 480px; margin: 20px auto; aspect-ratio: 4 / 5; border-radius: 12px; background: #1b1b1b; }
+.sticker { display: inline-block; margin-bottom: 18px; padding: 7px 16px; border-radius: 999px; font-size: 14px; font-weight: 700; color: #111; background: linear-gradient(100deg, #f7df1e, #ffab4a); box-shadow: 0 6px 18px rgba(255, 150, 40, .35); transform: rotate(-3deg); transition: transform .2s; }
+.sticker:hover { transform: rotate(0) scale(1.04); }
+@media (prefers-reduced-motion: reduce) { .sticker { transition: none; } }

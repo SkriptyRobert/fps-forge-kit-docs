@@ -41,7 +41,8 @@ export default defineConfig({
       { text: 'In the engine', items: [
         { text: 'Unity', link: '/engines/unity' },
         { text: 'Recoil, sway and sounds', link: '/engines/tuning' },
-        { text: 'Godot (experimental)', link: '/engines/godot' }
+        { text: 'Godot (experimental)', link: '/engines/godot' },
+        { text: 'Three.js and TypeScript', link: '/engines/threejs' }
       ] },
       { text: 'Reference', items: [
         { text: 'Export files', link: '/reference/export' },
