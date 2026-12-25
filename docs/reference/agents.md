@@ -1,0 +1,28 @@
+# AI agents
+
+An AI assistant with access to your Blender can set up a weapon with you. It uses the same functions as the buttons, so you can take over at any moment.
+
+```python
+import bpy, json
+
+def forge(cmd, **args):
+    bpy.ops.forge.api(request=json.dumps(dict(args, cmd=cmd)))
+    return json.loads(bpy.context.window_manager.forge_reply)
+
+forge("state")
+```
+
+| Command | Purpose |
+|---|---|
+| `help`, `state` | List commands, read the whole setup |
+| `load`, `turn` | Load a model, change its axes |
+| `set_size`, `set_point` | Size and markers |
+| `cut`, `uncut`, `show_part` | Parts |
+| `play`, `set_hands`, `tune_grip` | Clips, fingers, look, hold |
+| `preview`, `build`, `export` | Preview and export |
+
+Every reply has `ok`, `revision`, `next` and `errors` with a suggested fix. Lengths are in metres.
+
+## You stay in charge
+
+`build` needs the revision you looked at and `export` needs the ID of the finished preview. If anything changes in between, both stop working and a new preview is needed. An agent should pass them only after you say yes.
