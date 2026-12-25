@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.0.0...v1.0.1) (2026-12-25)
+
+### Fixed
+
+* correct colours in the video clips ([c9da639](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/c9da6394ea10347d9c5e762b05760d6ba0f412f1))
+
 ## 1.0.0 (2026-12-25)
 
 ### New
