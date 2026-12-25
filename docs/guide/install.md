@@ -4,6 +4,7 @@
 
 - Blender 5.x (tested with 5.3 on Windows)
 - Unity 6 with URP for the Unity importer
+- Node.js 22 or newer for the [Three.js controller](/engines/threejs)
 - `fps_forge_kit.zip`, the add-on package
 
 ## Blender

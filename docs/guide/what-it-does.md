@@ -6,7 +6,7 @@ You have a static weapon model from an artist, a store or your own scene. A firs
 |---|---|
 | One GLB, FBX or OBJ | Rigged weapon and arms as FBX and GLB |
 | A few minutes placing markers | 17 matching clips for weapon and arms |
-| Your approval of the preview | A Unity prefab you can play right away |
+| Your approval of the preview | A Unity prefab or a Three.js scene you can play right away |
 
 ## The five cards
 

@@ -55,4 +55,6 @@ In Unity choose **FPS Forge → Import export folder...** and press Play.
 
 <Clip name="game_walk" caption="The same weapon in Unity a moment later" />
 
+For the browser, run the same export with the [Three.js controller](/engines/threejs).
+
 Next: [Unity](/engines/unity).

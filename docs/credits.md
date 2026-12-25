@@ -14,7 +14,7 @@ It is shown only to demonstrate how the kit works.
 | Part | Licence |
 |---|---|
 | Blender add-on and Python tools | [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html) |
-| Unity and Godot scripts (`engines/`) | [MIT](https://opensource.org/license/mit) |
+| Unity, Three.js and Godot scripts (`engines/`) | [MIT](https://opensource.org/license/mit) |
 | 3D hands, rig and textures | Royalty-Free Commercial (No Attribution), built on the CC0 Human Base Meshes by Blender Studio |
 | This documentation | GPL-3.0-or-later |
 

@@ -24,8 +24,8 @@ features:
   - title: 17 baked clips
     details: Reloads, bolt pull, jam, inspect, sprint, attachments. One set fits every weapon you load.
     link: /guide/animations
-  - title: Playable in one import
-    details: The Unity importer builds materials, animators and a player prefab, then checks the hands against Blender.
+  - title: Playable in Unity and Three.js
+    details: The Unity importer builds materials, animators and a player prefab, then checks the hands against Blender. For the browser there is a [TypeScript controller](/engines/threejs).
     link: /engines/unity
 ---
 

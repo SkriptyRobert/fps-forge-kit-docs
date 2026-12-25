@@ -1,82 +1,78 @@
 # Three.js and TypeScript
 
-The GLB export loads straight into Three.js, with textures, hands and all 17 clips. Tested with three 0.188.0 and TypeScript.
+The kit includes a ready first person controller for the browser in `engines/three`. It reads one Wizard export and plays it, with the same feel and keys as the [Unity controller](/engines/unity). Tested with three 0.188 and TypeScript.
 
-## What you need
+![The demo running an exported rifle](/media/threejs.jpg)
 
-Copy `weapon.glb` and `arms.glb` from the export into your `public` folder, then:
+*Example model for demonstration: "AR-15" by [IVA (@dxmhl)](https://sketchfab.com/3d-models/ar-15-8f566f036a87474b804c493397d0e3f3), CC BY 4.0, cut and rigged with FPS Forge Kit.*
+
+## Run your weapon
+
+You need [Node.js](https://nodejs.org) 22 or newer. In the unzipped kit:
 
 ```sh
-npm i three
-npm i -D @types/three
+cd engines/three
+npm install
+npm run weapon -- "C:/path/to/your/export-folder"
+npm run dev
 ```
 
-## Loader
+Open the printed address and click to play.
 
-Save this as `forge.ts`:
+## What works
 
-```ts
-import * as THREE from 'three'
-import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
+- Walk, sprint, crouch, jump, lean and mouse look
+- Automatic and single fire, recoil, casings, muzzle flash and bullet marks
+- Aiming through the sight, sway, bob and pulling back at walls
+- Tactical and empty reload, inspect, bolt pull, malfunction and holster
+- Optic, muzzle device and foregrip come off and on
+- Sound events at the exact frame of each action
 
-export interface ForgeWeapon {
-  root: THREE.Group
-  clips: string[]
-  play(name: string, fade?: number): void
-  update(delta: number): void
-}
+## Keys
 
-const LOOPS = ['Idle', 'Walk', 'Sprint']
+| Key | Action | Key | Action |
+|---|---|---|---|
+| WASD, Shift | walk, sprint | R | reload |
+| C, Space | crouch, jump | X | automatic or single |
+| Q, E | lean | T, V, B | inspect, bolt, jam |
+| Wheel | walking speed | H | holster |
+| Mouse left, right | fire, aim | 1, 2, 3 | optic, muzzle, grip |
 
-// Weapon and arms share the origin and always play the clip of the same name.
-export async function loadForgeWeapon(folder: string): Promise<ForgeWeapon> {
-  const loader = new GLTFLoader()
-  const files = await Promise.all(['weapon.glb', 'arms.glb'].map(f => loader.loadAsync(`${folder}/${f}`)))
-  const root = new THREE.Group()
-  const parts = files.map(gltf => {
-    root.add(gltf.scene)
-    // Skinned arms would otherwise be culled by their rest pose bounds.
-    gltf.scene.traverse(o => { o.frustumCulled = false })
-    const mixer = new THREE.AnimationMixer(gltf.scene)
-    const actions = new Map(gltf.animations.map(c => [c.name.split('|').pop()!, mixer.clipAction(c)]))
-    return { mixer, actions, current: undefined as THREE.AnimationAction | undefined }
-  })
-  return {
-    root,
-    clips: [...parts[0].actions.keys()],
-    play(name, fade = 0.15) {
-      for (const p of parts) {
-        const next = p.actions.get(name)
-        if (!next) continue
-        next.reset()
-        next.setLoop(LOOPS.includes(name) ? THREE.LoopRepeat : THREE.LoopOnce, Infinity)
-        next.clampWhenFinished = true
-        if (p.current && p.current !== next) next.crossFadeFrom(p.current, fade, false)
-        next.play()
-        p.current = next
-      }
-    },
-    update(delta) { for (const p of parts) p.mixer.update(delta) }
-  }
-}
-```
+## Use it in your game
 
-## Use it
+Copy `engines/three/src/forge` into your project and put the export folder into `public`.
 
 ```ts
-const weapon = await loadForgeWeapon('/assault_rifle')
-scene.add(weapon.root)
-weapon.play('Idle')
+import { ForgeFPS } from './forge'
 
-const clock = new THREE.Clock()
-renderer.setAnimationLoop(() => {
-  weapon.update(clock.getDelta())
-  renderer.render(scene, camera)
+const fps = await ForgeFPS.create({
+  folder: '/weapon',
+  scene, camera,
+  element: renderer.domElement,
+  settings: { roundsPerMinute: 800, magazine: 30 },
+  colliders: [],          // THREE.Box3 the player cannot walk through
+  targets: [levelMesh],   // meshes that stop bullets
 })
+fps.onShot = hit => {}    // your damage and effects
+
+// every frame, before rendering
+fps.update(delta)
 ```
 
-The weapon sits at the origin and points to -Z. For a first person view put the camera close behind it, for example at `(-0.09, 0.16, 0.34)` looking along -Z, and adjust to your weapon.
+## Add sounds
 
-::: info What is not included
-This loads the models and plays the clips. Shooting, recoil, sway, sounds and removing attachments are ready made for [Unity](/engines/unity) only. In Three.js you write them yourself or let an AI agent do it, using the sockets and sound events in [weapon_contract.json](/reference/export).
+No sound files are included. Put yours into `public/sounds` and name them in the settings:
+
+```ts
+settings: { sounds: { fire: '/sounds/fire.wav', mag_out: '/sounds/mag_out.wav' } }
+```
+
+Slots: `fire`, `equip`, `holster`, `mag_out`, `mag_in`, `mag_tap`, `bolt_pull`, `bolt_release`, `muzzle_twist`, `muzzle_on`, `muzzle_off`, `optic_on`, `optic_off`. `fps.onSound` reports each event even without a file.
+
+## For AI agents
+
+`engines/three/README.md` tells an agent which file owns which behaviour, so you can ask for changes in plain words.
+
+::: info Limits
+One weapon at a time and box collision only. Magazine reserve, damage and enemies are yours to add. The scripts are MIT licensed.
 :::
