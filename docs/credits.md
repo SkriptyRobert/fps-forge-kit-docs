@@ -1,4 +1,4 @@
-# Credits and licences
+# Licences, credits and contact
 
 ## Demo weapon
 
@@ -11,9 +11,19 @@ It is shown only to demonstrate how the kit works.
 
 ## The kit
 
-- Add-on code: GPL-3.0-or-later.
-- Bundled hands: CC0, based on Human Base Meshes by Blender Studio (CC0).
+| Part | Licence |
+|---|---|
+| Blender add-on and Python tools | [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html) |
+| Unity and Godot scripts (`engines/`) | [MIT](https://opensource.org/license/mit) |
+| 3D hands, rig and textures | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), based on Human Base Meshes by Blender Studio |
+| This documentation | GPL-3.0-or-later |
+
+You can ship the MIT scripts and the CC0 hands in a closed commercial game. The GPL covers the Blender add-on itself, not the models you export with it.
 
 ## Your models
 
 You keep all rights to what you export. If you use a model from someone else, follow its licence.
+
+## Contact
+
+Questions, or interested in the kit? Write to [robert.pesout@gmail.com](mailto:robert.pesout@gmail.com).

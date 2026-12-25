@@ -23,3 +23,4 @@
   .VPHero.has-image .container { align-items: center; }
   .VPHero .image { flex: 1.25; margin: 0 !important; }
 }
+.vp-doc video.promo { display: block; width: 100%; max-width: 480px; margin: 20px auto; aspect-ratio: 4 / 5; border-radius: 12px; background: #1b1b1b; }

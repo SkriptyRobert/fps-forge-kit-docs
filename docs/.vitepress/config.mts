@@ -21,11 +21,14 @@ export default defineConfig({
       { text: 'Guide', link: '/guide/quick-start', activeMatch: '/guide/' },
       { text: 'Engines', link: '/engines/unity', activeMatch: '/engines/' },
       { text: 'Reference', link: '/reference/export', activeMatch: '/reference/' },
+      { text: 'Video', link: '/video' },
+      { text: 'Contact', link: '/credits#contact' },
       { text: 'Changelog', link: '/changelog' }
     ],
     sidebar: [
       { text: 'Start here', items: [
         { text: 'What it does', link: '/guide/what-it-does' },
+        { text: 'Video', link: '/video' },
         { text: 'Install', link: '/guide/install' },
         { text: 'Quick start', link: '/guide/quick-start' }
       ] },
@@ -47,14 +50,14 @@ export default defineConfig({
         { text: 'Troubleshooting', link: '/reference/troubleshooting' }
       ] },
       { text: 'About', items: [
-        { text: 'Credits and licences', link: '/credits' },
+        { text: 'Licences and contact', link: '/credits' },
         { text: 'Changelog', link: '/changelog' }
       ] }
     ],
     socialLinks: [{ icon: 'github', link: 'https://github.com/SkriptyRobert/fps-forge-kit-docs' }],
     footer: {
       message: 'Demo weapon: "AR-15" by IVA (@dxmhl), CC BY 4.0, not included in the kit.',
-      copyright: 'FPS Forge Kit'
+      copyright: 'FPS Forge Kit · GPL-3.0 add-on, MIT engine scripts, CC0 hands · <a href="mailto:robert.pesout@gmail.com">robert.pesout@gmail.com</a>'
     }
   }
 })

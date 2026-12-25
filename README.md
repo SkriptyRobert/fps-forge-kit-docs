@@ -30,3 +30,9 @@ Versions and [CHANGELOG.md](CHANGELOG.md) are generated from commit messages:
 ## Demo weapon
 
 "AR-15" by [IVA (@dxmhl)](https://sketchfab.com/3d-models/ar-15-8f566f036a87474b804c493397d0e3f3), licensed under [CC Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Modified (cut and rigged for demo purposes) using FPS Forge Kit. The model file is not in this repository.
+
+## Licences
+
+This documentation is licensed under [GPL-3.0-or-later](LICENSE). The kit it describes: Blender add-on GPL-3.0-or-later, Unity and Godot scripts MIT, bundled hands CC0. The demo weapon in the pictures and videos stays CC BY 4.0.
+
+Contact: robert.pesout@gmail.com

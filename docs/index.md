@@ -9,6 +9,9 @@ hero:
       text: Quick start
       link: /guide/quick-start
     - theme: alt
+      text: Watch the video
+      link: /video
+    - theme: alt
       text: See it in Unity
       link: /engines/unity
 features:
