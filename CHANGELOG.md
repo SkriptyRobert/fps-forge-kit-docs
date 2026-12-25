@@ -1,3 +1,9 @@
+## [1.4.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.3.1...v1.4.0) (2026-12-25)
+
+### New
+
+* Three.js controller guide ([669f66f](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/669f66f7500e7fd460374b22fdb9fc82b405c6ec))
+
 ## [1.3.1](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.3.0...v1.3.1) (2026-12-25)
 
 ### Documentation
