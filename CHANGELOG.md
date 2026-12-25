@@ -1,3 +1,9 @@
+## [1.3.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.2.0...v1.3.0) (2026-12-25)
+
+### New
+
+* cookie-free visit statistics ([9be4da3](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/9be4da32171e475df84c3afe5e8eecb9eff82c29))
+
 ## [1.2.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.1.0...v1.2.0) (2026-12-25)
 
 ### New
