@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.1.0...v1.2.0) (2026-12-25)
+
+### New
+
+* Three.js and TypeScript guide with a home page badge ([7215066](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/7215066f08a3dd7f06ef7fa3af6cb9498e78c154))
+
 ## [1.1.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.0.1...v1.1.0) (2026-12-25)
 
 ### New
