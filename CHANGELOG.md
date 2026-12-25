@@ -1,3 +1,9 @@
+## [1.3.1](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.3.0...v1.3.1) (2026-12-25)
+
+### Documentation
+
+* royalty-free licence for the bundled hands ([5d1f782](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/5d1f782cf8bc74b92920518858509fcd762d6d93))
+
 ## [1.3.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.2.0...v1.3.0) (2026-12-25)
 
 ### New
