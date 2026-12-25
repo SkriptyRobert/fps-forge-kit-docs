@@ -59,7 +59,7 @@ export default defineConfig({
     socialLinks: [{ icon: 'github', link: 'https://github.com/SkriptyRobert/fps-forge-kit-docs' }],
     footer: {
       message: 'Demo weapon: "AR-15" by IVA (@dxmhl), CC BY 4.0, not included in the kit.',
-      copyright: 'FPS Forge Kit · GPL-3.0 add-on, MIT engine scripts, CC0 hands · <a href="mailto:robert.pesout@gmail.com">robert.pesout@gmail.com</a>'
+      copyright: 'FPS Forge Kit · GPL-3.0 add-on, MIT engine scripts, royalty-free hands · <a href="mailto:robert.pesout@gmail.com">robert.pesout@gmail.com</a>'
     }
   }
 })

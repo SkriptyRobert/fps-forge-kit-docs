@@ -15,10 +15,10 @@ It is shown only to demonstrate how the kit works.
 |---|---|
 | Blender add-on and Python tools | [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html) |
 | Unity and Godot scripts (`engines/`) | [MIT](https://opensource.org/license/mit) |
-| 3D hands, rig and textures | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), based on Human Base Meshes by Blender Studio |
+| 3D hands, rig and textures | Royalty-Free Commercial (No Attribution), built on the CC0 Human Base Meshes by Blender Studio |
 | This documentation | GPL-3.0-or-later |
 
-You can ship the MIT scripts and the CC0 hands in a closed commercial game. The GPL covers the Blender add-on itself, not the models you export with it.
+You can ship the MIT scripts and the hands in a closed commercial game, without crediting anyone. You may not resell or share the hands, rig or textures on their own or in an asset pack. The GPL covers the Blender add-on itself, not the models you export with it.
 
 ## Your models
 

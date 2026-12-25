@@ -33,6 +33,6 @@ Versions and [CHANGELOG.md](CHANGELOG.md) are generated from commit messages:
 
 ## Licences
 
-This documentation is licensed under [GPL-3.0-or-later](LICENSE). The kit it describes: Blender add-on GPL-3.0-or-later, Unity and Godot scripts MIT, bundled hands CC0. The demo weapon in the pictures and videos stays CC BY 4.0.
+This documentation is licensed under [GPL-3.0-or-later](LICENSE). The kit it describes: Blender add-on GPL-3.0-or-later, Unity and Godot scripts MIT, bundled hands Royalty-Free Commercial (No Attribution). The demo weapon in the pictures and videos stays CC BY 4.0.
 
 Contact: robert.pesout@gmail.com
