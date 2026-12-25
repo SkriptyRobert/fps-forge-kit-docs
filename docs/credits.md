@@ -27,3 +27,7 @@ You keep all rights to what you export. If you use a model from someone else, fo
 ## Contact
 
 Questions, or interested in the kit? Write to [robert.pesout@gmail.com](mailto:robert.pesout@gmail.com).
+
+## Visit statistics
+
+This site counts page views with [GoatCounter](https://www.goatcounter.com/help/privacy). It sets no cookies and does not track you across sites.

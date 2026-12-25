@@ -9,7 +9,17 @@ export default {
   extends: DefaultTheme,
   Layout: () => h(DefaultTheme.Layout, null, { 'home-hero-image': () => h(Hero),
     'home-hero-info-before': () => h('a', { class: 'sticker', href: withBase('/engines/threejs') }, 'Three.js & TypeScript ready') }),
-  enhanceApp({ app }) {
+  enhanceApp({ app, router }) {
+    // count.js counts the first page itself. Later pages change without a reload.
+    if (typeof window !== 'undefined') {
+      let counted = window.location.pathname
+      router.onAfterRouteChange = () => {
+        const path = window.location.pathname
+        if (path === counted) return
+        counted = path
+        ;(window as any).goatcounter?.count?.({ path })
+      }
+    }
     app.component('Clip', Clip)
   }
 }

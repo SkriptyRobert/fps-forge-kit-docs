@@ -7,6 +7,7 @@ export default defineConfig({
   cleanUrls: true,
   lastUpdated: true,
   head: [
+    ['script', { 'data-goatcounter': 'https://fpsforgekit.goatcounter.com/count', async: '', src: 'https://gc.zgo.at/count.js' }],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/fps-forge-kit-docs/logo.svg' }],
     ['meta', { name: 'theme-color', content: '#ff9628' }],
     ['meta', { property: 'og:title', content: 'FPS Forge Kit' }],
