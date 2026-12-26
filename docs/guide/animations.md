@@ -32,6 +32,8 @@ The buttons with the pause sign freeze the clip at the moment the hand touches t
 
 The change applies only around the contact, the rest of the clip stays as it was. **Reset** brings the default back.
 
+The fingers follow the real shape of your optic and suppressor. Version 1.4.0 computes both holds again, so corrections of the optic and the suppressor saved in an older version are left out. Set them again if you still need them.
+
 ## Handling style
 
 Two games made with the kit do not have to move alike. **Handling style** on card 4 changes how the weapon behaves in every action. The hands keep their grip, only the motion between the holds changes.
