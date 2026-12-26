@@ -6,7 +6,7 @@ The kit includes a ready first person controller for the browser in `engines/thr
 
 *Example models for demonstration, CC BY 4.0, cut and rigged with FPS Forge Kit. [Credits](/credits)*
 
-[Play the demo in your browser](/play/index.html){target="_self"}. Press <kbd>F</kbd> to change the weapon and <kbd>P</kbd> to watch the showcase.
+[Try the Three.js demo in your browser](/play/index.html){target="_self"}. Press <kbd>F</kbd> to change the weapon and <kbd>P</kbd> to watch the showcase.
 
 <Clip name="game_grip" caption="Key 3: foregrip off and on" />
 <Clip name="game_jam" caption="Key N on the pistol: a stuck case" />

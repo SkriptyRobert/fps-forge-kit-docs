@@ -39,11 +39,19 @@ onBeforeUnmount(() => { off(); watcher?.disconnect() })
 <template>
   <div class="range">
     <div class="range-frame">
-      <video ref="video" :src="withBase('/media/range.mp4')" :poster="withBase('/media/range.jpg')" loop playsinline controls preload="auto"
-        aria-label="Rifle, submachine gun and pistol in the Three.js demo: parts taken off, shots and a stuck case cleared by hand" />
+      <video ref="video" :src="withBase('/media/product.mp4')" :poster="withBase('/media/product.jpg')" loop playsinline controls preload="auto"
+        aria-label="Three static weapon models become playable: shots on the range, ten steps in Blender, an AI agent driving the add-on, then the same weapons in game" />
       <div class="ribbon"><span>FPS controller<br>included</span></div>
       <button v-if="silent" class="range-sound" type="button" @click="sound">🔊 Turn the sound on</button>
     </div>
-    <p>Recorded in the Three.js demo. <a :href="withBase('/play/index.html')" target="_self">Play it yourself</a>, about 75 MB.</p>
+    <p>Recorded in Blender and on the demo range. <a :href="withBase('/play/index.html')" target="_self">Try the Three.js demo in your browser</a>, nothing to install.</p>
+  </div>
+  <div class="range">
+    <h2>See it on the range</h2>
+    <div class="range-frame">
+      <video :src="withBase('/media/range.mp4')" :poster="withBase('/media/range.jpg')" playsinline controls preload="none" @play="video?.pause()"
+        aria-label="Rifle, submachine gun and pistol in the Three.js demo: parts taken off, shots and a stuck case cleared by hand" />
+    </div>
+    <p>55 seconds of the Three.js demo. <a :href="withBase('/play/index.html')" target="_self">Try it in your browser</a>.</p>
   </div>
 </template>

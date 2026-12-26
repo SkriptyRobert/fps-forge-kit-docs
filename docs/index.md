@@ -3,10 +3,10 @@ layout: home
 hero:
   name: FPS Forge Kit
   text: Any weapon model, ready for first person
-  tagline: A Blender add-on that puts hands on your weapon, separates its parts, bakes 25 clips and gives you a playable prefab.
+  tagline: A Blender add-on that puts hands on your weapon, separates its parts, bakes 25 clips and gives you a playable prefab. Your AI agent can drive it for you.
   actions:
     - theme: brand
-      text: Try the play demo in Three.js
+      text: Try the Three.js demo in your browser
       link: /play/index.html
       target: _self
     - theme: alt
@@ -31,4 +31,10 @@ features:
   - title: Playable in Unity and Three.js
     details: The Unity importer builds materials, animators and a player prefab, then checks the hands against Blender. For the browser there is a TypeScript controller.
     link: /engines/unity
+  - title: AI agent friendly
+    details: Ask in plain words. Your AI assistant knows the kit and drives the add-on with ready commands for size, fingers, looks, parts and clips.
+    link: /reference/agents
+  - title: You have the last word
+    details: The agent shows you a preview first. Nothing is built or exported until you confirm that exact version.
+    link: /reference/agents
 ---
