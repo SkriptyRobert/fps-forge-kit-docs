@@ -1,3 +1,9 @@
+## [1.7.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.6.1...v1.7.0) (2026-12-26)
+
+### New
+
+* add the new range film, the current playable demo and the guide to posing hands ([90a0777](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/90a0777b40a71cc6baeda7fca63278b50b61d095))
+
 ## [1.6.1](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.6.0...v1.6.1) (2026-12-26)
 
 ### Documentation
