@@ -7,12 +7,13 @@
 | `weapon_contract.json` | Sockets, parts, pivots and sound events |
 | `motion.json` | Clip lengths and hand positions for the import check |
 
-Use FBX in Unity and GLB in Godot.
+Use FBX in Unity and GLB in Three.js and Godot.
 
 ## Good to know
 
 - Units are metres, scale is 1. Forward is +Y and up is +Z in the JSON files.
 - Clips are baked at 30 fps with no constraints, so any engine can play them.
+- With a separated foregrip every clip also has a `_Bare` version for the hold without it.
 - The arms have 36 deform bones, the same for every hand model.
 
 ## Sockets
@@ -28,4 +29,4 @@ Use FBX in Unity and GLB in Godot.
 ]
 ```
 
-`frame` counts from 1. `time_s` is seconds from the start of the clip.
+`frame` counts from 1. `time_s` is seconds from the start of the clip. Events of a part are there only when you separated it, for example `grip_off` and `grip_on` for the foregrip.

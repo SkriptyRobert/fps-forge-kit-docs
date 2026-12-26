@@ -22,10 +22,12 @@ The hand is life size. If the weapon looks wrong next to it, choose the weapon t
 
 ## 3. Place the hands
 
-Drag **Right hand** to the pistol grip and **Left hand** to the handguard. The arms follow. Then set the fingers.
+Drag **Right hand** to the pistol grip and **Left hand** to the handguard. The arms follow. Then click **Lay fingers on the weapon** and correct what is left with the sliders.
 
 <Clip name="markers" caption="G moves a marker, R rotates it" />
-<Clip name="fingers" caption="Every finger has its own slider" />
+<Clip name="seat" caption="Lay fingers on the weapon, one click per hand" />
+
+A finger still sits wrong? **Turn joints in 3D** lets you rotate every joint with the mouse.
 
 More in [Size, grip and fingers](/guide/grip).
 
@@ -53,8 +55,12 @@ On card **5 Export** click **Approve markers and build**, look at the preview, t
 
 In Unity choose **FPS Forge → Import export folder...** and press Play.
 
-<Clip name="game_walk" caption="The same weapon in Unity a moment later" />
+![The same rifle in Unity](/media/unity_walk.jpg)
 
 For the browser, run the same export with the [Three.js controller](/engines/threejs).
+
+<Clip name="game_walk" caption="The same rifle in the Three.js demo" />
+
+*Example models for demonstration, CC BY 4.0, cut and rigged with FPS Forge Kit. [Credits](/credits)*
 
 Next: [Unity](/engines/unity).

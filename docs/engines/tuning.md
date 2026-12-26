@@ -19,6 +19,7 @@ Select `<asset_id>_settings` in `Assets/ForgeWeapons/<asset_id>`. All values of 
 | Sway and bob | Sway degrees | 1.4° |
 | | Bob height | 0.008 m |
 | Wall | Pull back, raise | 0.28 m, 30° |
+| Muzzle device | Muzzle Removal: Auto, Screw or Quick | Auto, pulls off devices shorter than 9 cm |
 
 Walking, sprinting and mouse speed are on `ForgePlayerMotor` of the player object.
 

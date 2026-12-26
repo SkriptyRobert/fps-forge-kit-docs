@@ -18,10 +18,15 @@ Card **4 Clips** plays the clips on your weapon. There are 25, the menu shows th
 
 <Clip name="reload_empty" caption="Reload_Empty: magazine out, magazine in, bolt" />
 <Clip name="muzzle_off" caption="Muzzle_Off: the hand unscrews the suppressor" />
+<Clip name="optic_off" caption="Optic_Off: the hand takes the optic from above" />
+
+`Muzzle_Quick_Off` and `Muzzle_Quick_On` pull the device off instead of unscrewing it. The controllers pick them for devices shorter than 9 cm, or as you set [Muzzle Removal](/engines/tuning#values).
+
+<Clip name="game_quick" caption="Muzzle_Quick_Off and Muzzle_Quick_On in the demo range" />
 
 ## Fine tune the grip
 
-The **stop at contact** buttons freeze the clip at the moment the hand touches the magazine, handle, suppressor, optic or foregrip. Then adjust **Hand offset**, **Hand rotation** and the fingers.
+The buttons with the pause sign freeze the clip at the moment the hand touches the magazine, handle, suppressor, optic or foregrip. Then adjust **Hand offset**, **Hand rotation** and the fingers.
 
 <Clip name="tune" caption="Setting how the hand holds the optic" />
 
@@ -31,8 +36,15 @@ The change applies only around the contact, the rest of the clip stays as it was
 
 When you separate the foregrip, every clip gets a second version named `_Bare`, where the hand holds the handguard. The hold is fitted to your weapon and you can correct it in the same place. The Unity and Three.js controllers switch the versions for you.
 
+**Weapon without the grip** on card 4 shows these versions in Blender.
+
+<Clip name="grip_off" caption="Grip_Off: the foregrip comes off and the hand returns to the handguard" />
+<Clip name="game_bare" caption="Reload without the foregrip in the demo range" />
+
 ## First person check
 
 Click **FPS / 3D** to look through the game camera.
 
 <Clip name="first_person" caption="The view your player will have" />
+
+*Example models for demonstration, CC BY 4.0, cut and rigged with FPS Forge Kit. [Credits](/credits)*

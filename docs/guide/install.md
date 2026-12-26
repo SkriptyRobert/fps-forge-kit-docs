@@ -20,6 +20,14 @@ You can also use *Edit → Preferences → Get Extensions*, then *Install from D
 Install the new ZIP the same way and restart Blender. Save your scene first.
 :::
 
-## Unity
+## What is in the package
 
-See [Unity](/engines/unity). The engine files are in the `engines` folder of the kit.
+Unzip the whole kit first. `START_HERE.md` leads you through it.
+
+| Folder | Content |
+|---|---|
+| `dist` | `fps_forge_kit.zip` for Blender and `Forge_Arms.blend` with the hands |
+| `engines` | Controllers for [Unity](/engines/unity), [Three.js](/engines/threejs) and [Godot](/engines/godot) |
+| `pipelines` | [Command line](/reference/cli) for batches |
+| `contracts` | Format of the JSON files |
+| `AGENTS.md`, `.claude/skills` | Instructions for [AI agents](/reference/agents) |

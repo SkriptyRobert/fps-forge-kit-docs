@@ -11,7 +11,7 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/fps-forge-kit-docs/logo.svg' }],
     ['meta', { name: 'theme-color', content: '#ff9628' }],
     ['meta', { property: 'og:title', content: 'FPS Forge Kit' }],
-    ['meta', { property: 'og:description', content: 'Any 3D weapon model, ready for first person in Unity and Godot.' }],
+    ['meta', { property: 'og:description', content: 'Any 3D weapon model, ready for first person in Unity and Three.js.' }],
     ['meta', { property: 'og:image', content: 'https://skriptyrobert.github.io/fps-forge-kit-docs/media/hero.jpg' }]
   ],
   themeConfig: {
