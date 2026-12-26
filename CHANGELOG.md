@@ -1,3 +1,9 @@
+## [1.6.1](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.6.0...v1.6.1) (2026-12-26)
+
+### Documentation
+
+* credit the free models under the weapon pictures ([7dbfea0](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/7dbfea0c2bc1710fa81a2bcb5848d9dadf66a344))
+
 ## [1.6.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.5.0...v1.6.0) (2026-12-26)
 
 ### New
