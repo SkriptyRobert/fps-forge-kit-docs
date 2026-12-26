@@ -44,7 +44,7 @@ onBeforeUnmount(() => { off(); watcher?.disconnect() })
       <div class="ribbon"><span>FPS controller<br>included</span></div>
       <button v-if="silent" class="range-sound" type="button" @click="sound">🔊 Turn the sound on</button>
     </div>
-    <p>Recorded in Blender and on the demo range. <a :href="withBase('/play/index.html')" target="_self">Try the Three.js demo in your browser</a>, nothing to install.</p>
+    <p>Recorded in Blender and on the demo range. <a href="https://bertsoftware.itch.io/fps-forge-kit-demo" target="_blank" rel="noreferrer">Try the Three.js demo in your browser</a>, nothing to install.</p>
   </div>
   <div class="range">
     <h2>See it on the range</h2>
@@ -52,6 +52,6 @@ onBeforeUnmount(() => { off(); watcher?.disconnect() })
       <video :src="withBase('/media/range.mp4')" :poster="withBase('/media/range.jpg')" playsinline controls preload="none" @play="video?.pause()"
         aria-label="Rifle, submachine gun and pistol in the Three.js demo: parts taken off, shots and a stuck case cleared by hand" />
     </div>
-    <p>55 seconds of the Three.js demo. <a :href="withBase('/play/index.html')" target="_self">Try it in your browser</a>.</p>
+    <p>55 seconds of the Three.js demo. <a href="https://bertsoftware.itch.io/fps-forge-kit-demo" target="_blank" rel="noreferrer">Try it in your browser</a>.</p>
   </div>
 </template>

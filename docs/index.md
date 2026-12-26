@@ -7,8 +7,7 @@ hero:
   actions:
     - theme: brand
       text: Try the Three.js demo in your browser
-      link: /play/index.html
-      target: _self
+      link: https://bertsoftware.itch.io/fps-forge-kit-demo
     - theme: alt
       text: Quick start
       link: /guide/quick-start

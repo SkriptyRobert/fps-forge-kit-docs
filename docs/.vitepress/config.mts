@@ -22,7 +22,7 @@ export default defineConfig({
       { text: 'Guide', link: '/guide/quick-start', activeMatch: '/guide/' },
       { text: 'Engines', link: '/engines/unity', activeMatch: '/engines/' },
       { text: 'Reference', link: '/reference/export', activeMatch: '/reference/' },
-      { text: 'Three.js demo', link: '/play/index.html', target: '_self' },
+      { text: 'Three.js demo', link: 'https://bertsoftware.itch.io/fps-forge-kit-demo' },
       { text: 'Video', link: '/video' },
       { text: 'Contact', link: '/credits#contact' },
       { text: 'Changelog', link: '/changelog' }
