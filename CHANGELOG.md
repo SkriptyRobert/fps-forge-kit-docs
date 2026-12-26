@@ -1,3 +1,16 @@
+## [1.10.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.9.1...v1.10.0) (2026-12-26)
+
+### New
+
+* add the roadmap, handling styles and the locked hold without the foregrip ([8794a20](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/8794a20c30b329eca518bba0a868da27e05a307c))
+* record the whole product film with the new elbows and add stickers to the home page ([4f9c3c1](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/4f9c3c1f48ec717ca93ded4d1fe38349274ac39e))
+* show the new holds of the optic and the suppressor in all clips and films ([b2cc814](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/b2cc81440fcac33ed1c7b5ce4f0948a6d6ef71d0))
+
+### Documentation
+
+* say how the kit saves AI tokens and drop the video button ([b4ad468](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/b4ad468d77e4d15dd5eb31ee3e6bad82532dc700))
+* take the poster from the current product film ([e66d15a](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/e66d15a3a4d48919f649dd7f772254d94e21d68b))
+
 ## [1.9.1](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.9.0...v1.9.1) (2026-12-26)
 
 ### Fixed
