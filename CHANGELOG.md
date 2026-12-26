@@ -1,3 +1,9 @@
+## [1.9.1](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.9.0...v1.9.1) (2026-12-26)
+
+### Fixed
+
+* open the Three.js demo on itch.io ([2456f3e](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/2456f3e25f131d4c5f1e68c5bebdcc8fb1fe98f2))
+
 ## [1.9.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.8.0...v1.9.0) (2026-12-26)
 
 ### New
