@@ -1,3 +1,9 @@
+## [1.9.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.8.0...v1.9.0) (2026-12-26)
+
+### New
+
+* present the kit with a new product film and point to the AI agent and the browser demo ([4d38c73](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/4d38c73e2945d5e76fb990c4aee2658bbef59f08))
+
 ## [1.8.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.7.0...v1.8.0) (2026-12-26)
 
 ### New
