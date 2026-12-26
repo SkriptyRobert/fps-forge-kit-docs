@@ -2,9 +2,14 @@
 
 The kit includes a ready first person controller for the browser in `engines/three`. It reads one Wizard export and plays it, with the same feel and keys as the [Unity controller](/engines/unity). Tested with three 0.188 and TypeScript.
 
-![The demo running an exported rifle](/media/threejs.jpg)
+![The playable demo with an exported rifle](/media/threejs.jpg)
 
-*Example model for demonstration: "AR-15" by [IVA (@dxmhl)](https://sketchfab.com/3d-models/ar-15-8f566f036a87474b804c493397d0e3f3), CC BY 4.0, cut and rigged with FPS Forge Kit.*
+*Example models for demonstration, CC BY 4.0, cut and rigged with FPS Forge Kit. [Credits](/credits)*
+
+[Play the demo in your browser](/play/index.html){target="_self"}. Press <kbd>F</kbd> to change the weapon and <kbd>P</kbd> to watch the showcase.
+
+<Clip name="game_grip" caption="Key 3: foregrip off and on" />
+<Clip name="game_jam" caption="Key N on the pistol: a stuck case" />
 
 ## Run your weapon
 
@@ -37,6 +42,7 @@ Open the printed address and click to play.
 | Q, E | lean | T, V, B | inspect, bolt, jam |
 | Wheel | walking speed | H | holster |
 | Mouse left, right | fire, aim | 1, 2, 3 | optic, muzzle, grip |
+| N | second malfunction, a stuck case on a pistol | | |
 
 ## Use it in your game
 

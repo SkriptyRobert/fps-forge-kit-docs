@@ -23,6 +23,8 @@ The eye hides the part, so you can check what stayed behind. The pencil opens th
 
 If the model already has a separate magazine or bolt, it is found for you.
 
+A separated grip also adds the clips [without the foregrip](/guide/animations#without-the-foregrip).
+
 ## Cut methods
 
 **Automatic** is right most of the time. Change it when the result is not clean:

@@ -46,11 +46,14 @@ If an arm turns out too stretched or too folded, the panel tells you which one a
 
 The right index finger can rest on the trigger, lie along the weapon, or follow the sliders.
 
-<Clip name="fingers" caption="Closing the fingers around the grip" />
+<Clip name="seat" caption="Lay fingers on the weapon" />
+<Clip name="fingers" caption="Every finger has its own slider" />
 
 ## Turn joints in 3D
 
 For a thumb or a finger that still sits wrong, click **Turn joints in 3D**.
+
+<Clip name="joints" caption="Turning the thumb and the index finger" />
 
 ![Finger bones of a hand on a pistol with rotation rings on the selected joint](/media/pose.jpg)
 
