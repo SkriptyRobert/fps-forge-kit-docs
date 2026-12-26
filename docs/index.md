@@ -6,6 +6,10 @@ hero:
   tagline: A Blender add-on that puts hands on your weapon, separates its parts, bakes 17 clips and gives you a playable prefab.
   actions:
     - theme: brand
+      text: Try the play demo in Three.js
+      link: /play/index.html
+      target: _self
+    - theme: alt
       text: Quick start
       link: /guide/quick-start
     - theme: alt
@@ -30,6 +34,10 @@ features:
 ---
 
 <div style="max-width:960px;margin:56px auto 0">
+
+## Play it in your browser
+
+A shooting range with three weapons made with the kit: a rifle, a submachine gun and a pistol. Mouse and keyboard, about 75 MB to download. <a href="/fps-forge-kit-docs/play/index.html" target="_self">Open the demo</a>.
 
 <Clip name="game_optic" caption="Taking the optic off and putting it back, recorded in Unity" />
 

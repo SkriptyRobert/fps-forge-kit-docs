@@ -22,6 +22,7 @@ export default defineConfig({
       { text: 'Guide', link: '/guide/quick-start', activeMatch: '/guide/' },
       { text: 'Engines', link: '/engines/unity', activeMatch: '/engines/' },
       { text: 'Reference', link: '/reference/export', activeMatch: '/reference/' },
+      { text: 'Play demo', link: '/play/index.html', target: '_self' },
       { text: 'Video', link: '/video' },
       { text: 'Contact', link: '/credits#contact' },
       { text: 'Changelog', link: '/changelog' }
@@ -58,7 +59,7 @@ export default defineConfig({
     ],
     socialLinks: [{ icon: 'github', link: 'https://github.com/SkriptyRobert/fps-forge-kit-docs' }],
     footer: {
-      message: 'Demo weapon: "AR-15" by IVA (@dxmhl), CC BY 4.0, not included in the kit.',
+      message: 'Demo weapons: CC BY 4.0, <a href="/fps-forge-kit-docs/play/CREDITS.md">authors</a>, not included in the kit.',
       copyright: 'FPS Forge Kit · GPL-3.0 add-on, MIT engine scripts, royalty-free hands · <a href="mailto:robert.pesout@gmail.com">robert.pesout@gmail.com</a>'
     }
   }

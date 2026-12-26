@@ -1,0 +1,437 @@
+{
+  "asset_id": "vector",
+  "version": "1.0.0",
+  "source_sha256": "ec8543fb8cf97d03ffa3eb772c33aad963b34d5cc17325447387576485dfc1a2",
+  "space": "root_m_Yforward_Zup",
+  "anchors_sha256": "c9aedb5af42f8153436f3de65b6a2a210b5b8b65d18293c20eda039775e1867a",
+  "review": "approved",
+  "parts": {
+    "body": {
+      "node": "body",
+      "bone": "Weapon_Root",
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "bolt": {
+      "node": "bolt",
+      "bone": "Weapon_Bolt",
+      "pivot_m": [
+        -0.0068326666951179504,
+        0.18630163371562958,
+        0.04266234114766121
+      ]
+    },
+    "optic": {
+      "node": "optic",
+      "bone": "Weapon_Optic",
+      "pivot_m": [
+        0.008092098869383335,
+        0.098885178565979,
+        0.0970311164855957
+      ]
+    },
+    "grip": {
+      "node": "grip",
+      "bone": "Weapon_Grip",
+      "pivot_m": [
+        0.008092098869383335,
+        0.22787778079509735,
+        -0.03302759677171707
+      ]
+    },
+    "magazine": {
+      "node": "magazine",
+      "bone": "Weapon_Mag",
+      "pivot_m": [
+        0.008092098869383335,
+        0.10847965627908707,
+        -0.11404778063297272
+      ]
+    },
+    "muzzle": {
+      "node": "muzzle",
+      "bone": "Weapon_Muzzle",
+      "pivot_m": [
+        0.008092098869383335,
+        0.42829620838165283,
+        0.035199910402297974
+      ]
+    }
+  },
+  "sockets": {
+    "socket_hand_r": {
+      "position_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_xyzw": [
+        0.1663074493408203,
+        0.029473351314663887,
+        -0.019480276852846146,
+        0.9854408502578735
+      ]
+    },
+    "socket_hand_l": {
+      "position_m": [
+        0.019242472015321255,
+        0.23343944549560547,
+        -0.03120757546275854
+      ],
+      "rotation_xyzw": [
+        -0.19873562455177307,
+        0.09745260328054428,
+        -0.010766117833554745,
+        0.9751365184783936
+      ]
+    },
+    "socket_muzzle": {
+      "position_m": [
+        0.008092098869383335,
+        0.5722135752439499,
+        0.035199929028749466
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "socket_eject": {
+      "position_m": [
+        0.0294131962582469,
+        0.1564520988613367,
+        0.04799256846308708
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "socket_optic": {
+      "position_m": [
+        0.008092098869383335,
+        0.07649796456098557,
+        0.0991632528603077
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "rig": {
+    "armature": "Armature_Rifle",
+    "root_bone": "Weapon_Root"
+  },
+  "audio_events": [
+    {
+      "name": "equip",
+      "clip": "Equip",
+      "frame": 1,
+      "time_s": 0.0
+    },
+    {
+      "name": "holster",
+      "clip": "Holster",
+      "frame": 1,
+      "time_s": 0.0
+    },
+    {
+      "name": "fire",
+      "clip": "Fire",
+      "frame": 1,
+      "time_s": 0.0
+    },
+    {
+      "name": "fire",
+      "clip": "Fire_ADS",
+      "frame": 1,
+      "time_s": 0.0
+    },
+    {
+      "name": "mag_out",
+      "clip": "Reload_Tactical",
+      "frame": 20,
+      "time_s": 0.633
+    },
+    {
+      "name": "mag_in",
+      "clip": "Reload_Tactical",
+      "frame": 53,
+      "time_s": 1.733
+    },
+    {
+      "name": "mag_out",
+      "clip": "Reload_Empty",
+      "frame": 20,
+      "time_s": 0.633
+    },
+    {
+      "name": "mag_in",
+      "clip": "Reload_Empty",
+      "frame": 53,
+      "time_s": 1.733
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "Reload_Empty",
+      "frame": 71,
+      "time_s": 2.333
+    },
+    {
+      "name": "bolt_release",
+      "clip": "Reload_Empty",
+      "frame": 78,
+      "time_s": 2.567
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "Bolt_Pull",
+      "frame": 11,
+      "time_s": 0.333
+    },
+    {
+      "name": "bolt_release",
+      "clip": "Bolt_Pull",
+      "frame": 18,
+      "time_s": 0.567
+    },
+    {
+      "name": "mag_tap",
+      "clip": "Malfunction",
+      "frame": 40,
+      "time_s": 1.3
+    },
+    {
+      "name": "mag_tap",
+      "clip": "Malfunction",
+      "frame": 47,
+      "time_s": 1.533
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "Malfunction",
+      "frame": 62,
+      "time_s": 2.033
+    },
+    {
+      "name": "bolt_release",
+      "clip": "Malfunction",
+      "frame": 72,
+      "time_s": 2.367
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "Malfunction",
+      "frame": 77,
+      "time_s": 2.533
+    },
+    {
+      "name": "bolt_release",
+      "clip": "Malfunction",
+      "frame": 87,
+      "time_s": 2.867
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_Off",
+      "frame": 28,
+      "time_s": 0.9
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_Off",
+      "frame": 56,
+      "time_s": 1.833
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_Off",
+      "frame": 84,
+      "time_s": 2.767
+    },
+    {
+      "name": "muzzle_off",
+      "clip": "Muzzle_Off",
+      "frame": 104,
+      "time_s": 3.433
+    },
+    {
+      "name": "muzzle_on",
+      "clip": "Muzzle_On",
+      "frame": 32,
+      "time_s": 1.033
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_On",
+      "frame": 40,
+      "time_s": 1.3
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_On",
+      "frame": 68,
+      "time_s": 2.233
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_On",
+      "frame": 96,
+      "time_s": 3.167
+    },
+    {
+      "name": "muzzle_off",
+      "clip": "Muzzle_Quick_Off",
+      "frame": 26,
+      "time_s": 0.833
+    },
+    {
+      "name": "muzzle_on",
+      "clip": "Muzzle_Quick_On",
+      "frame": 36,
+      "time_s": 1.167
+    },
+    {
+      "name": "optic_off",
+      "clip": "Optic_Off",
+      "frame": 38,
+      "time_s": 1.233
+    },
+    {
+      "name": "optic_on",
+      "clip": "Optic_On",
+      "frame": 54,
+      "time_s": 1.767
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "Stovepipe",
+      "frame": 56,
+      "time_s": 1.833
+    },
+    {
+      "name": "case_out",
+      "clip": "Stovepipe",
+      "frame": 60,
+      "time_s": 1.967
+    },
+    {
+      "name": "bolt_release",
+      "clip": "Stovepipe",
+      "frame": 64,
+      "time_s": 2.1
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "Pistol_Inspect",
+      "frame": 78,
+      "time_s": 2.567
+    },
+    {
+      "name": "bolt_release",
+      "clip": "Pistol_Inspect",
+      "frame": 90,
+      "time_s": 2.967
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "AR_Malfunction2",
+      "frame": 27,
+      "time_s": 0.867
+    },
+    {
+      "name": "bolt_release",
+      "clip": "AR_Malfunction2",
+      "frame": 34,
+      "time_s": 1.1
+    },
+    {
+      "name": "mag_out",
+      "clip": "AR_Malfunction2",
+      "frame": 60,
+      "time_s": 1.967
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "AR_Malfunction2",
+      "frame": 93,
+      "time_s": 3.067
+    },
+    {
+      "name": "bolt_release",
+      "clip": "AR_Malfunction2",
+      "frame": 100,
+      "time_s": 3.3
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "AR_Malfunction2",
+      "frame": 113,
+      "time_s": 3.733
+    },
+    {
+      "name": "bolt_release",
+      "clip": "AR_Malfunction2",
+      "frame": 120,
+      "time_s": 3.967
+    },
+    {
+      "name": "mag_in",
+      "clip": "AR_Malfunction2",
+      "frame": 154,
+      "time_s": 5.1
+    },
+    {
+      "name": "mag_tap",
+      "clip": "AR_Malfunction2",
+      "frame": 166,
+      "time_s": 5.5
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "AR_Malfunction2",
+      "frame": 187,
+      "time_s": 6.2
+    },
+    {
+      "name": "bolt_release",
+      "clip": "AR_Malfunction2",
+      "frame": 194,
+      "time_s": 6.433
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "SMG_Malfunction",
+      "frame": 21,
+      "time_s": 0.667
+    },
+    {
+      "name": "bolt_release",
+      "clip": "SMG_Malfunction",
+      "frame": 66,
+      "time_s": 2.167
+    },
+    {
+      "name": "mag_tap",
+      "clip": "SMG_Malfunction",
+      "frame": 88,
+      "time_s": 2.9
+    },
+    {
+      "name": "mag_tap",
+      "clip": "SMG_Malfunction",
+      "frame": 96,
+      "time_s": 3.167
+    }
+  ]
+}

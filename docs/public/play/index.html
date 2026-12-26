@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FPS Forge Kit - playable demo</title>
+  <script type="module" crossorigin src="./assets/index-BzUjmz2i.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C4fJKXxI.css">
+</head>
+<body>
+  <div id="hud">
+    <div id="top"><div><b id="score">0</b><span>SCORE</span></div><div><b id="accuracy">--</b><span>ACCURACY</span></div></div>
+    <div id="cross"><i></i><i></i><i></i><i></i><em></em></div>
+    <div id="hit"><i></i><i></i><i></i><i></i></div>
+    <div id="points"></div>
+    <div id="prompt"></div>
+    <div id="body"><span id="stance">READY</span><div id="stamina"><i id="breath"></i></div></div>
+    <div id="gun">
+      <div id="parts"><span id="part-optic"><kbd>1</kbd>OPTIC</span><span id="part-muzzle"><kbd>2</kbd>SUPPRESSOR</span><span id="part-grip"><kbd>3</kbd>GRIP</span></div>
+      <div id="count"><b id="ammo">30</b><div><span id="weapon"></span><span id="mode">AUTO</span></div></div>
+      <div id="rounds"></div>
+    </div>
+    <div id="rec">REC</div>
+  </div>
+  <div id="menu">
+    <section>
+      <h1>FPS FORGE KIT</h1>
+      <p>Weapon, hands and all animations come from one Blender export.</p>
+      <dl>
+        <dt>WASD</dt><dd>move</dd><dt>Shift</dt><dd>sprint</dd>
+        <dt>C / Space</dt><dd>crouch, jump</dd><dt>Q / E</dt><dd>lean</dd>
+        <dt>Mouse</dt><dd>fire, aim</dd><dt>R</dt><dd>reload</dd>
+        <dt>1 2 3</dt><dd>optic, suppressor, grip</dd><dt>X</dt><dd>auto or semi</dd>
+        <dt>T V B</dt><dd>inspect, bolt, jam</dd><dt>H</dt><dd>holster</dd>
+        <dt class="sidearm" hidden>F / N</dt><dd class="sidearm" hidden>switch weapon, stuck case (pistol)</dd>
+        <dt>P</dt><dd>watch the showcase</dd><dt>O / K</dt><dd>hide HUD, record</dd>
+      </dl>
+      <button id="play" disabled>LOADING</button>
+      <small>"<a href="https://sketchfab.com/3d-models/ar-15-8f566f036a87474b804c493397d0e3f3" target="_blank" rel="noopener">AR-15</a>" by IVA (@dxmhl), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, modified: cut and rigged with FPS Forge Kit.<span class="smg" hidden> "<a href="https://sketchfab.com/3d-models/smg-kriss-v-5d2a5e8bff1445a78aea42c8da7485d8" target="_blank" rel="noopener">SMG Kriss V</a>" by NanouJune, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, modified: sights folded, cut and rigged with FPS Forge Kit.</span><span class="sidearm" hidden> "<a href="https://sketchfab.com/3d-models/kimber-1911-12b70050f764456fb4db69a37a96c505" target="_blank" rel="noopener">Kimber 1911</a>" by m.daneshyab, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, modified the same way.</span> Textures: Poly Haven, CC0. Sounds: CC0. <a href="./CREDITS.md" target="_blank">All credits</a></small>
+    </section>
+  </div>
+</body>
+</html>

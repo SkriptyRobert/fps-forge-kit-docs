@@ -1,0 +1,317 @@
+{
+  "asset_id": "assault_rifle",
+  "version": "1.0.0",
+  "source_sha256": "56b1b0b55506c5753736d9bde846c5eafceed516739b2db64249ce6114c57669",
+  "space": "root_m_Yforward_Zup",
+  "anchors_sha256": "16c1b553369a4baff5a05134f3f3d6bc95f0d04b9764b65903365b05a36d0f9a",
+  "review": "approved",
+  "parts": {
+    "body": {
+      "node": "body",
+      "bone": "Weapon_Root",
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "bolt": {
+      "node": "bolt",
+      "bone": "Weapon_Bolt",
+      "pivot_m": [
+        0.00022626054123975337,
+        0.007163107395172119,
+        0.10604222118854523
+      ]
+    },
+    "magazine": {
+      "node": "magazine",
+      "bone": "Weapon_Mag",
+      "pivot_m": [
+        0.00041276763658970594,
+        0.10935957729816437,
+        0.07032385468482971
+      ]
+    },
+    "optic": {
+      "node": "optic",
+      "bone": "Weapon_Optic",
+      "pivot_m": [
+        0.0003679102228488773,
+        0.0590888112783432,
+        0.16064180433750153
+      ]
+    },
+    "grip": {
+      "node": "grip",
+      "bone": "Weapon_Grip",
+      "pivot_m": [
+        0.00022626007557846606,
+        0.25280827283859253,
+        0.032094355672597885
+      ]
+    },
+    "muzzle": {
+      "node": "muzzle",
+      "bone": "Weapon_Muzzle",
+      "pivot_m": [
+        0.00022626007557846606,
+        0.4628082811832428,
+        0.08609436452388763
+      ]
+    }
+  },
+  "sockets": {
+    "socket_hand_r": {
+      "position_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_xyzw": [
+        0.15148824453353882,
+        0.12992168962955475,
+        -0.10132058709859848,
+        0.974631130695343
+      ]
+    },
+    "socket_hand_l": {
+      "position_m": [
+        0.01800555075169541,
+        0.30317334830760956,
+        0.06687719561159611
+      ],
+      "rotation_xyzw": [
+        -0.3439038395881653,
+        -0.3471066951751709,
+        -0.44354304671287537,
+        0.751343309879303
+      ]
+    },
+    "socket_muzzle": {
+      "position_m": [
+        0.00036649819230660796,
+        0.5698082447052002,
+        0.0863398052752018
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "socket_eject": {
+      "position_m": [
+        0.00619689971790649,
+        0.06652436405420303,
+        0.0878346897661686
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "socket_optic": {
+      "position_m": [
+        0.0003679102082969621,
+        0.10078755766153336,
+        0.13814641907811165
+      ],
+      "rotation_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "rig": {
+    "armature": "Armature_Rifle",
+    "root_bone": "Weapon_Root"
+  },
+  "audio_events": [
+    {
+      "name": "equip",
+      "clip": "Equip",
+      "frame": 1,
+      "time_s": 0.0
+    },
+    {
+      "name": "holster",
+      "clip": "Holster",
+      "frame": 1,
+      "time_s": 0.0
+    },
+    {
+      "name": "fire",
+      "clip": "Fire",
+      "frame": 1,
+      "time_s": 0.0
+    },
+    {
+      "name": "fire",
+      "clip": "Fire_ADS",
+      "frame": 1,
+      "time_s": 0.0
+    },
+    {
+      "name": "mag_out",
+      "clip": "Reload_Tactical",
+      "frame": 20,
+      "time_s": 0.633
+    },
+    {
+      "name": "mag_in",
+      "clip": "Reload_Tactical",
+      "frame": 53,
+      "time_s": 1.733
+    },
+    {
+      "name": "mag_out",
+      "clip": "Reload_Empty",
+      "frame": 20,
+      "time_s": 0.633
+    },
+    {
+      "name": "mag_in",
+      "clip": "Reload_Empty",
+      "frame": 53,
+      "time_s": 1.733
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "Reload_Empty",
+      "frame": 71,
+      "time_s": 2.333
+    },
+    {
+      "name": "bolt_release",
+      "clip": "Reload_Empty",
+      "frame": 78,
+      "time_s": 2.567
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "Bolt_Pull",
+      "frame": 11,
+      "time_s": 0.333
+    },
+    {
+      "name": "bolt_release",
+      "clip": "Bolt_Pull",
+      "frame": 18,
+      "time_s": 0.567
+    },
+    {
+      "name": "mag_tap",
+      "clip": "Malfunction",
+      "frame": 40,
+      "time_s": 1.3
+    },
+    {
+      "name": "mag_tap",
+      "clip": "Malfunction",
+      "frame": 47,
+      "time_s": 1.533
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "Malfunction",
+      "frame": 62,
+      "time_s": 2.033
+    },
+    {
+      "name": "bolt_release",
+      "clip": "Malfunction",
+      "frame": 72,
+      "time_s": 2.367
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "Malfunction",
+      "frame": 77,
+      "time_s": 2.533
+    },
+    {
+      "name": "bolt_release",
+      "clip": "Malfunction",
+      "frame": 87,
+      "time_s": 2.867
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_Off",
+      "frame": 28,
+      "time_s": 0.9
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_Off",
+      "frame": 56,
+      "time_s": 1.833
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_Off",
+      "frame": 84,
+      "time_s": 2.767
+    },
+    {
+      "name": "muzzle_off",
+      "clip": "Muzzle_Off",
+      "frame": 104,
+      "time_s": 3.433
+    },
+    {
+      "name": "muzzle_on",
+      "clip": "Muzzle_On",
+      "frame": 32,
+      "time_s": 1.033
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_On",
+      "frame": 40,
+      "time_s": 1.3
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_On",
+      "frame": 68,
+      "time_s": 2.233
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_On",
+      "frame": 96,
+      "time_s": 3.167
+    },
+    {
+      "name": "muzzle_off",
+      "clip": "Muzzle_Quick_Off",
+      "frame": 26,
+      "time_s": 0.833
+    },
+    {
+      "name": "muzzle_on",
+      "clip": "Muzzle_Quick_On",
+      "frame": 36,
+      "time_s": 1.167
+    },
+    {
+      "name": "optic_off",
+      "clip": "Optic_Off",
+      "frame": 38,
+      "time_s": 1.233
+    },
+    {
+      "name": "optic_on",
+      "clip": "Optic_On",
+      "frame": 54,
+      "time_s": 1.767
+    }
+  ]
+}

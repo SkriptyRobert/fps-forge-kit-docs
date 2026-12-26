@@ -7,6 +7,8 @@ The rifle in the pictures and videos is not part of FPS Forge Kit.
 > "AR-15" by [IVA (@dxmhl)](https://sketchfab.com/3d-models/ar-15-8f566f036a87474b804c493397d0e3f3), licensed under [CC Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
 > Modified (cut and rigged for demo purposes) using FPS Forge Kit.
 
+The playable demo adds two more weapons, both modified and licensed under [CC Attribution 4.0](https://creativecommons.org/licenses/by/4.0/): "[SMG Kriss V](https://sketchfab.com/3d-models/smg-kriss-v-5d2a5e8bff1445a78aea42c8da7485d8)" by NanouJune and "[Kimber 1911](https://sketchfab.com/3d-models/kimber-1911-12b70050f764456fb4db69a37a96c505)" by m.daneshyab.
+
 It is shown only to demonstrate how the kit works.
 
 ## The kit
