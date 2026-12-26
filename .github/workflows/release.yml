@@ -30,6 +30,10 @@ jobs:
       - run: npm run release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Bring dev up to the release
+        run: |
+          git fetch origin main dev
+          git push origin origin/main:refs/heads/dev || echo "::warning::dev has newer work, merge main into it by hand"
 
   deploy:
     needs: release

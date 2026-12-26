@@ -73,3 +73,25 @@
 
 /* Pages with a wide picture instead of the side menu */
 @media (min-width: 960px) { .wide .VPDoc .container, .wide .VPDoc .content, .wide .VPDoc .content-container { max-width: 1152px !important; } }
+
+/* Die-cut stickers: white border, one lifted corner */
+.slaps { display: flex; flex-wrap: wrap; gap: 18px 22px; margin-top: 30px; }
+.slap { position: relative; display: inline-flex; align-items: center; gap: 10px; padding: 9px 18px 9px 13px; border: 5px solid #fff; border-radius: 18px; font-family: 'Arial Black', 'Segoe UI Black', Inter, sans-serif; font-size: 19px; font-weight: 900; line-height: 1.05; letter-spacing: -.02em; text-transform: uppercase; box-shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 10px 22px rgba(0, 0, 0, .32); transition: transform .2s; }
+.slap::after { content: ''; position: absolute; right: -5px; bottom: -5px; width: 20px; height: 20px; border-radius: 9px 0 18px 0; background: linear-gradient(135deg, #fff 0 38%, #c9c9c9 50%, rgba(0, 0, 0, .18) 52%, transparent 60%); }
+.slap small { display: block; margin-bottom: 2px; font: 700 11px/1.2 Inter, sans-serif; letter-spacing: .06em; }
+.slap svg { flex: none; width: 32px; height: 32px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.slap:hover { transform: rotate(0) scale(1.05); }
+.slap:focus-visible { outline: 3px solid var(--vp-c-brand-1); outline-offset: 3px; }
+.slap-vibe { color: #fff; background: linear-gradient(120deg, #5b2be0, #a12bd6); transform: rotate(-4deg); }
+.slap-noob { color: #12210a; background: linear-gradient(120deg, #b9f23c, #58d66a); transform: rotate(3deg); }
+.range .slap-buy { display: table; margin: 30px auto 26px; padding: 16px 34px 18px; border-width: 7px; border-radius: 26px; text-align: center; font-size: 25px; color: #17120a; background: radial-gradient(circle at 25% 20%, #ffe45c, #ff9628 85%); transform: rotate(-2.5deg); }
+.slap-buy b { display: block; margin: 4px 0 8px; font-size: 44px; font-weight: 900; line-height: 1; }
+.slap-buy small { font-size: 14px; letter-spacing: 0; text-transform: none; }
+.range .slap-buy:hover { transform: rotate(0) scale(1.04); }
+@media (max-width: 959px) { .slaps { justify-content: center; } }
+@media (max-width: 640px) {
+  .slap { font-size: 16px; }
+  .range .slap-buy { padding: 13px 18px 15px; font-size: 18px; }
+  .slap-buy b { font-size: 27px; white-space: nowrap; }
+}
+@media (prefers-reduced-motion: reduce) { .slap { transition: none; } }
