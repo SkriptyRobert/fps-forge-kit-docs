@@ -1,3 +1,9 @@
+## [1.8.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.7.0...v1.8.0) (2026-12-26)
+
+### New
+
+* show version 1.3.0 in new clips, complete the guide and present the controller on the home page ([f7c858f](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/f7c858f6e1fb031a5e13bc4587119ccf9c81837f))
+
 ## [1.7.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.6.1...v1.7.0) (2026-12-26)
 
 ### New
