@@ -25,7 +25,11 @@ export default defineConfig({
       { text: 'Three.js demo', link: 'https://bertsoftware.itch.io/fps-forge-kit-demo' },
       { text: 'Video', link: '/video' },
       { text: 'Roadmap', link: '/roadmap' },
-      { text: 'Contact', link: '/credits#contact' },
+      { text: 'Help', items: [
+        { text: 'Report a bug', link: '/report' },
+        { text: 'Troubleshooting', link: '/reference/troubleshooting' },
+        { text: 'Contact', link: '/credits#contact' }
+      ] },
       { text: 'Changelog', link: '/changelog' }
     ],
     sidebar: [
@@ -55,13 +59,14 @@ export default defineConfig({
       ] },
       { text: 'About', items: [
         { text: 'Roadmap', link: '/roadmap' },
+        { text: 'Report a bug', link: '/report' },
         { text: 'Licences and contact', link: '/credits' },
         { text: 'Changelog', link: '/changelog' }
       ] }
     ],
     socialLinks: [{ icon: 'github', link: 'https://github.com/SkriptyRobert/fps-forge-kit-docs' }],
     footer: {
-      message: 'Demo weapons: CC BY 4.0, <a href="/fps-forge-kit-docs/play/CREDITS.md">authors</a>, not included in the kit.',
+      message: 'Demo weapons: CC BY 4.0, <a href="/fps-forge-kit-docs/play/CREDITS.md">authors</a>, not included in the kit. <a href="/fps-forge-kit-docs/report">Report a bug</a>',
       copyright: 'FPS Forge Kit · GPL-3.0 add-on, MIT engine scripts, royalty-free hands · <a href="mailto:robert.pesout@gmail.com">robert.pesout@gmail.com</a>'
     }
   }

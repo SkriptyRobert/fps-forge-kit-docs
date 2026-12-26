@@ -5,12 +5,15 @@ import Weapons from './Weapons.vue'
 import RangeVideo from './RangeVideo.vue'
 import Roadmap from './Roadmap.vue'
 import Stickers from './Stickers.vue'
+import Report from './Report.vue'
+import ReportPage from './ReportPage.vue'
 import { h } from 'vue'
 import './style.css'
 
 export default {
   extends: DefaultTheme,
   Layout: () => h(DefaultTheme.Layout, null, {
+    'doc-footer-before': () => h(ReportPage),
     'home-hero-image': () => h(Weapons),
     'home-hero-after': () => h(RangeVideo),
     'home-hero-actions-after': () => h(Stickers),
@@ -28,5 +31,6 @@ export default {
     }
     app.component('Clip', Clip)
     app.component('Roadmap', Roadmap)
+    app.component('Report', Report)
   }
 }
