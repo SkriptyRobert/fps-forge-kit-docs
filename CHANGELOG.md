@@ -1,3 +1,9 @@
+## [1.5.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.4.1...v1.5.0) (2026-12-26)
+
+### New
+
+* add the playable Three.js demo to the site ([5d54b97](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/5d54b975972f955a4ae2f7974cfc54c667209c43))
+
 ## [1.4.1](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.4.0...v1.4.1) (2026-12-25)
 
 ### Documentation
