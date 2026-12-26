@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Troubleshooting
+    url: https://skriptyrobert.github.io/fps-forge-kit-docs/reference/troubleshooting
+    about: Quick fixes for the usual problems

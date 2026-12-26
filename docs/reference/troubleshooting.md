@@ -29,3 +29,7 @@
 | No sounds | Fill the sound slots. Exports without `audio_events` must be exported again |
 | The hand holds air after the foregrip comes off | Export again with 1.3.0 or newer |
 | A part cannot be removed | Separate it on card 3 and export again |
+
+## Still stuck?
+
+[Report a bug](/report). Add the versions you use and the error message.
