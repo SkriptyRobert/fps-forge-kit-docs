@@ -1,3 +1,9 @@
+## [1.11.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.10.1...v1.11.0) (2026-12-26)
+
+### New
+
+* report a bug from the website ([bddf901](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/bddf901dd48ac2521dca1652d491dae8db4e3477))
+
 ## [1.10.1](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.10.0...v1.10.1) (2026-12-26)
 
 ### Documentation
