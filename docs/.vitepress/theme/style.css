@@ -83,6 +83,7 @@
 .slap:hover { transform: rotate(0) scale(1.05); }
 .slap:focus-visible { outline: 3px solid var(--vp-c-brand-1); outline-offset: 3px; }
 .slap-vibe { color: #fff; background: linear-gradient(120deg, #5b2be0, #a12bd6); transform: rotate(-4deg); }
+.slap-save { color: #1f1300; background: linear-gradient(120deg, #ffe14a, #ff9a2e); transform: rotate(-2deg); }
 .slap-noob { color: #12210a; background: linear-gradient(120deg, #b9f23c, #58d66a); transform: rotate(3deg); }
 .range .slap-buy { display: table; margin: 30px auto 26px; padding: 16px 34px 18px; border-width: 7px; border-radius: 26px; text-align: center; font-size: 25px; color: #17120a; background: radial-gradient(circle at 25% 20%, #ffe45c, #ff9628 85%); transform: rotate(-2.5deg); }
 .slap-buy b { display: block; margin: 4px 0 8px; font-size: 44px; font-weight: 900; line-height: 1; }

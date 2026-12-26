@@ -28,6 +28,14 @@ forge("state")
 
 Every reply has `ok`, `revision`, `next` and `errors` with a suggested fix. Lengths are in metres.
 
+## Save tokens
+
+Asking an AI to write first person hands, grips and reloads from scratch usually means many rounds of code, screenshots and corrections, and you pay for each of them with tokens or your plan limit.
+
+Here that work is already done. The assistant sends short commands such as `seat_fingers` or `set_style` and gets a short reply with the next step. Hands, clips and the engine controller come from the kit, so there is nothing to generate again.
+
+You can also do everything with the buttons in Blender, without any AI. How much you save depends on your assistant and your weapon.
+
 ## You stay in charge
 
 `build` needs the revision you looked at and `export` needs the ID of the finished preview. If anything changes in between, both stop working and a new preview is needed. An agent should pass them only after you say yes.
