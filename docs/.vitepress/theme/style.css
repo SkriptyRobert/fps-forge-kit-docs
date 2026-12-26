@@ -69,3 +69,4 @@
 .weapon span { white-space: nowrap; line-height: 1.7; }
 .weapon:not(:first-child) span { left: 6px; bottom: 6px; padding: 1px 8px; font-size: 12px; }
 .weapon:not(:first-child) em { display: none; }
+.range h2 { margin: 0 0 20px; text-align: center; font-size: 28px; font-weight: 700; line-height: 1.2; }
