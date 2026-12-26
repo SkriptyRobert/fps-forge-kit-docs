@@ -3,6 +3,8 @@ import { withBase } from 'vitepress'
 import Clip from './Clip.vue'
 import Weapons from './Weapons.vue'
 import RangeVideo from './RangeVideo.vue'
+import Roadmap from './Roadmap.vue'
+import Stickers from './Stickers.vue'
 import { h } from 'vue'
 import './style.css'
 
@@ -11,6 +13,7 @@ export default {
   Layout: () => h(DefaultTheme.Layout, null, {
     'home-hero-image': () => h(Weapons),
     'home-hero-after': () => h(RangeVideo),
+    'home-hero-actions-after': () => h(Stickers),
     'home-hero-info-before': () => h('a', { class: 'sticker', href: withBase('/engines/threejs') }, 'Three.js & TypeScript ready') }),
   enhanceApp({ app, router }) {
     // count.js counts the first page itself. Later pages change without a reload.
@@ -24,5 +27,6 @@ export default {
       }
     }
     app.component('Clip', Clip)
+    app.component('Roadmap', Roadmap)
   }
 }

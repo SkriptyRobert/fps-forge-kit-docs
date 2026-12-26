@@ -44,6 +44,9 @@ onBeforeUnmount(() => { off(); watcher?.disconnect() })
       <div class="ribbon"><span>FPS controller<br>included</span></div>
       <button v-if="silent" class="range-sound" type="button" @click="sound">🔊 Turn the sound on</button>
     </div>
+    <a class="slap slap-buy" href="https://bertsoftware.itch.io/blender-fps-forge-kit" target="_blank" rel="noreferrer">
+      <span>Broo, I need this shit.<b>Take my money!</b><small>Get FPS Forge Kit on itch.io →</small></span>
+    </a>
     <p>Recorded in Blender and on the demo range. <a href="https://bertsoftware.itch.io/fps-forge-kit-demo" target="_blank" rel="noreferrer">Try the Three.js demo in your browser</a>, nothing to install.</p>
   </div>
   <div class="range">

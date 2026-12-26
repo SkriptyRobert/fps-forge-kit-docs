@@ -1,0 +1,10 @@
+#!/bin/sh
+# A push to main publishes a version. Stop it while a branch on this computer still holds work that is not in it.
+# Turn on once per clone: git config core.hooksPath .githooks
+dir=$(git rev-parse --show-toplevel); zero=0000000000000000000000000000000000000000
+while read -r _ sha remote _; do
+  [ "$remote" = refs/heads/main ] || continue
+  [ "$sha" = $zero ] && continue
+  sh "$dir/setup/check_branches.sh" "$sha" strict || { echo "Merge these branches into dev first, or delete them if they are obsolete. Push stopped."; exit 1; }
+done
+exit 0

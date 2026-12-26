@@ -24,6 +24,7 @@ export default defineConfig({
       { text: 'Reference', link: '/reference/export', activeMatch: '/reference/' },
       { text: 'Three.js demo', link: 'https://bertsoftware.itch.io/fps-forge-kit-demo' },
       { text: 'Video', link: '/video' },
+      { text: 'Roadmap', link: '/roadmap' },
       { text: 'Contact', link: '/credits#contact' },
       { text: 'Changelog', link: '/changelog' }
     ],
@@ -53,6 +54,7 @@ export default defineConfig({
         { text: 'Troubleshooting', link: '/reference/troubleshooting' }
       ] },
       { text: 'About', items: [
+        { text: 'Roadmap', link: '/roadmap' },
         { text: 'Licences and contact', link: '/credits' },
         { text: 'Changelog', link: '/changelog' }
       ] }

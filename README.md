@@ -17,6 +17,8 @@ npm run dev
 
 Pages are Markdown files in `docs/`. Every push to `main` builds and publishes the site.
 
+Changes go into `dev` first and reach `main` through a pull request. `setup/check_branches.sh` lists work that a version would miss; `git config core.hooksPath .githooks` turns on the check before a push to `main`.
+
 ## Versions
 
 Versions and [CHANGELOG.md](CHANGELOG.md) are generated from commit messages:

@@ -32,11 +32,35 @@ The buttons with the pause sign freeze the clip at the moment the hand touches t
 
 The change applies only around the contact, the rest of the clip stays as it was. **Reset** brings the default back.
 
+The fingers follow the real shape of your optic and suppressor. Version 1.4.0 computes both holds again, so corrections of the optic and the suppressor saved in an older version are left out. Set them again if you still need them.
+
+## Handling style
+
+Two games made with the kit do not have to move alike. **Handling style** on card 4 changes how the weapon behaves in every action. The hands keep their grip, only the motion between the holds changes.
+
+| Style | Feels like |
+|---|---|
+| Balanced | The usual motion |
+| Tactical | Quick and tidy, little sway |
+| Heavy | Slower, the weapon has mass and hits hard at contacts |
+| Arcade | Fast, with a big spring |
+| Shaky | Unrest in the hands, for a tired or scared character |
+
+**Own values** opens the six numbers behind a style: tempo, lean to the hand, weapon response, bounce, contact strength and unrest of the hands. 1.00 is the usual value.
+
+The export carries the style and the controllers in Unity, Three.js and Godot follow it. [Change it in the game](/engines/tuning#handling-style)
+
 ## Without the foregrip
 
-When you separate the foregrip, every clip gets a second version named `_Bare`, where the hand holds the handguard. The hold is fitted to your weapon and you can correct it in the same place. The Unity and Three.js controllers switch the versions for you.
+When you separate the foregrip, every clip gets a second version named `_Bare`, where the hand holds the handguard. The Unity and Three.js controllers switch the versions for you.
 
-**Weapon without the grip** on card 4 shows these versions in Blender.
+The add-on only proposes this hold. You decide how it looks, in **Hold without the foregrip** on card 4:
+
+1. **Show** takes the foregrip off in Blender.
+2. **Lay fingers on the weapon** closes the fingers, **Turn the hand in 3D** and the sliders correct the rest.
+3. **Lock the hold** saves it. Nothing computes it again, not even when you move a marker or cut another part.
+
+**Unlock and edit** opens it again, **New proposal** starts over. Card 5 reminds you if the hold is not locked yet.
 
 <Clip name="grip_off" caption="Grip_Off: the foregrip comes off and the hand returns to the handguard" />
 <Clip name="game_bare" caption="Reload without the foregrip in the demo range" />
