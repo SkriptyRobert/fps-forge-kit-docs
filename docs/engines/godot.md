@@ -18,4 +18,4 @@ Add a CharacterBody3D with `forge_player.gd` and set **Weapon Scene**, **Arms Sc
 
 ## Recoil and sounds
 
-Create a resource of type `ForgeWeaponSettings` and save it as `weapon_settings.tres`. It has the same values and sound slots as in [Unity](/engines/tuning). The signal `audio_event` is raised for every event.
+Create a resource of type `ForgeWeaponSettings` and save it as `weapon_settings.tres`. It has the same values, sound slots and handling styles as in [Unity](/engines/tuning). The signal `audio_event` is raised for every event.

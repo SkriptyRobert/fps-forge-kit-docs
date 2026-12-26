@@ -3,6 +3,7 @@ import { withBase } from 'vitepress'
 import Clip from './Clip.vue'
 import Weapons from './Weapons.vue'
 import RangeVideo from './RangeVideo.vue'
+import Roadmap from './Roadmap.vue'
 import { h } from 'vue'
 import './style.css'
 
@@ -24,5 +25,6 @@ export default {
       }
     }
     app.component('Clip', Clip)
+    app.component('Roadmap', Roadmap)
   }
 }

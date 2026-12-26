@@ -6,7 +6,7 @@ The kit includes a ready first person controller for the browser in `engines/thr
 
 *Example models for demonstration, CC BY 4.0, cut and rigged with FPS Forge Kit. [Credits](/credits)*
 
-[Try the Three.js demo in your browser](https://bertsoftware.itch.io/fps-forge-kit-demo). Press <kbd>F</kbd> to change the weapon and <kbd>P</kbd> to watch the showcase.
+[Try the Three.js demo in your browser](https://bertsoftware.itch.io/fps-forge-kit-demo). Press <kbd>F</kbd> to change the weapon, <kbd>G</kbd> to change the handling style and <kbd>P</kbd> to watch the showcase.
 
 <Clip name="game_grip" caption="Key 3: foregrip off and on" />
 <Clip name="game_jam" caption="Key N on the pistol: a stuck case" />
@@ -64,6 +64,15 @@ fps.onShot = (hit, ray) => {}   // your damage and effects, ray is the path of t
 // every frame, before rendering
 fps.update(delta)
 ```
+
+## Change the handling style
+
+```ts
+fps.setHandling('HEAVY')                    // springs and tempo, at once
+await fps.restyle('/weapon/styles/HEAVY')   // clips exported in that style
+```
+
+The second line needs a small extra export with bones only, about 1 MB. [Command line](/reference/cli#another-handling-style) makes it. The change waits until the hands are free, so you can call it in the middle of a reload.
 
 ## Add sounds
 

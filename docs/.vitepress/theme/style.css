@@ -70,3 +70,6 @@
 .weapon:not(:first-child) span { left: 6px; bottom: 6px; padding: 1px 8px; font-size: 12px; }
 .weapon:not(:first-child) em { display: none; }
 .range h2 { margin: 0 0 20px; text-align: center; font-size: 28px; font-weight: 700; line-height: 1.2; }
+
+/* Pages with a wide picture instead of the side menu */
+@media (min-width: 960px) { .wide .VPDoc .container, .wide .VPDoc .content, .wide .VPDoc .content-container { max-width: 1152px !important; } }

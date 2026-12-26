@@ -44,7 +44,7 @@ If an arm turns out too stretched or too folded, the panel tells you which one a
 2. Under **Lay fingers on the weapon** click **Left hand** or **Right hand**. The fingers close until they touch the mesh.
 3. Correct single fingers with the sliders, or turn the joints as shown below.
 
-The right index finger can rest on the trigger, lie along the weapon, or follow the sliders.
+The right index finger can rest on the trigger, lie along the weapon, or follow the sliders. A finger that lies along the weapon goes to the trigger when you fire.
 
 <Clip name="seat" caption="Lay fingers on the weapon" />
 <Clip name="fingers" caption="Every finger has its own slider" />

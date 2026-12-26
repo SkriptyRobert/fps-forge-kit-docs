@@ -16,12 +16,14 @@ forge("state")
 
 | Command | Purpose |
 |---|---|
-| `help`, `state` | List the 17 commands with parameters, read the whole setup |
+| `help`, `state` | List the 19 commands with parameters, read the whole setup |
 | `load`, `turn` | Load a model, change its axes |
 | `set_size`, `set_point` | Size and markers |
 | `cut`, `uncut`, `show_part` | Parts |
 | `play`, `set_hands`, `tune_grip` | Clips, fingers, look, hold |
 | `seat_fingers`, `pose_hand` | Lay the fingers on the weapon, turn single joints and the palm |
+| `bare_hold` | Tune and lock the hold without the foregrip |
+| `set_style` | Handling style |
 | `preview`, `build`, `export` | Preview and export |
 
 Every reply has `ok`, `revision`, `next` and `errors` with a suggested fix. Lengths are in metres.

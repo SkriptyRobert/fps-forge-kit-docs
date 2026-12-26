@@ -27,6 +27,16 @@ $cli = 'pipelines/forge_cli.py'
 & $py $cli export --source local/rifle.glb --anchors out/rifle/prep/anchors.json --build out/rifle/build --approval <review_id> --out out/rifle/final
 ```
 
+## Another handling style
+
+The same approved build can be exported in another [handling style](/guide/animations#handling-style). The holds stay as you approved them. `--clips-only` leaves the meshes out.
+
+```powershell
+& $py $cli export --source local/rifle.glb --anchors out/rifle/prep/anchors.json --build out/rifle/build --approval <review_id> --handling HEAVY --clips-only --out out/rifle/heavy
+```
+
+## Results and options
+
 Each command prints one line of JSON and returns 0 for PASS or 1 for FAIL.
 
 | Option | Meaning |
@@ -35,4 +45,6 @@ Each command prints one line of JSON and returns 0 for PASS or 1 for FAIL.
 | `--length` | Exact length in metres |
 | `--forward`, `--up` | Axes of the source, for example `--forward=-X` |
 | `--static-copy` | Drop the rig of the source on the copy |
+| `--handling` | STANDARD, TACTICAL, HEAVY, ARCADE or SHAKY for this export |
+| `--clips-only` | Export bones and clips without meshes |
 | `--blender` | Path to Blender if it is not found |

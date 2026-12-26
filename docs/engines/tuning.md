@@ -20,6 +20,7 @@ Select `<asset_id>_settings` in `Assets/ForgeWeapons/<asset_id>`. All values of 
 | | Bob height | 0.008 m |
 | Wall | Pull back, raise | 0.28 m, 30° |
 | Muzzle device | Muzzle Removal: Auto, Screw or Quick | Auto, pulls off devices shorter than 9 cm |
+| Handling | From Export, a style or Custom | From Export |
 
 Walking, sprinting and mouse speed are on `ForgePlayerMotor` of the player object.
 
@@ -28,6 +29,10 @@ A shot leaves along the line the weapon points at in that moment, so the kick of
 ::: tip A stronger weapon
 Raise **Kick up** and **Camera kick** together. Kick up moves the weapon, camera kick moves the view.
 :::
+
+## Handling style
+
+The weapon moves in the [style you picked in Blender](/guide/animations#handling-style). **Handling** replaces it for this weapon: recoil, sway and springs change at once and the clips play at the tempo of the new style. How far the weapon leans inside a clip changes only with a new export.
 
 ## Sounds
 
