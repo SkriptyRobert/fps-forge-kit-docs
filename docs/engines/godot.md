@@ -10,7 +10,7 @@ For Godot 4.3 or newer.
 2. Add `weapon.glb`, `arms.glb` and `weapon_contract.json` from your export.
 3. Open the folder in Godot, wait for the import and press <kbd>F5</kbd>.
 
-Keys are the same as in [Unity](/engines/unity#controls), without attachments.
+Keys are the same as in [Unity](/engines/unity#controls). Of the attachments only the foregrip comes off.
 
 ## In your own game
 

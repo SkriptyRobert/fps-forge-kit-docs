@@ -22,6 +22,8 @@ Select `<asset_id>_settings` in `Assets/ForgeWeapons/<asset_id>`. All values of 
 
 Walking, sprinting and mouse speed are on `ForgePlayerMotor` of the player object.
 
+A shot leaves along the line the weapon points at in that moment, so the kick of one round moves the next.
+
 ::: tip A stronger weapon
 Raise **Kick up** and **Camera kick** together. Kick up moves the weapon, camera kick moves the view.
 :::
@@ -38,6 +40,7 @@ The kit ships no sound files. Drag your `.wav` or `.ogg` files into the slots of
 | bolt_pull, bolt_release | The handle goes back and is let go |
 | muzzle_twist, muzzle_off, muzzle_on | Each turn, off, seated |
 | optic_off, optic_on | The optic leaves or meets the rail |
+| grip_off, grip_on | The foregrip leaves or meets the rail |
 
 **Pitch variation** changes every sound a little, 0.05 means ±5 %.
 

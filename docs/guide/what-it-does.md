@@ -5,7 +5,7 @@ You have a static weapon model from an artist, a store or your own scene. A firs
 | You bring | You get |
 |---|---|
 | One GLB, FBX or OBJ | Rigged weapon and arms as FBX and GLB |
-| A few minutes placing markers | 17 matching clips for weapon and arms |
+| A few minutes placing markers | 25 matching clips for weapon and arms |
 | Your approval of the preview | A Unity prefab or a Three.js scene you can play right away |
 
 ## The five cards
@@ -22,6 +22,6 @@ The add-on is a panel in the Blender sidebar with five cards. You can go back to
 
 - It does not model or texture weapons.
 - It does not keep an existing rig. Use *Static copy* to work on a copy without it.
-- Fingers do not collide with the mesh automatically. You set them with sliders.
+- Fingers do not avoid the mesh during clips. **Lay fingers on the weapon** closes them around it once, the rest you fine tune.
 
 Your source file is never changed. All work happens on copies on your computer.

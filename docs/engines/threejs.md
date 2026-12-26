@@ -22,7 +22,7 @@ Open the printed address and click to play.
 ## What works
 
 - Walk, sprint, crouch, jump, lean and mouse look
-- Automatic and single fire, recoil, casings, muzzle flash and bullet marks
+- Automatic and single fire, recoil that moves the next shot, brass casings, muzzle flash and bullet holes
 - Aiming through the sight, sway, bob and pulling back at walls
 - Tactical and empty reload, inspect, bolt pull, malfunction and holster
 - Optic, muzzle device and foregrip come off and on
@@ -53,7 +53,7 @@ const fps = await ForgeFPS.create({
   colliders: [],          // THREE.Box3 the player cannot walk through
   targets: [levelMesh],   // meshes that stop bullets
 })
-fps.onShot = hit => {}    // your damage and effects
+fps.onShot = (hit, ray) => {}   // your damage and effects, ray is the path of the bullet
 
 // every frame, before rendering
 fps.update(delta)
@@ -67,7 +67,7 @@ No sound files are included. Put yours into `public/sounds` and name them in the
 settings: { sounds: { fire: '/sounds/fire.wav', mag_out: '/sounds/mag_out.wav' } }
 ```
 
-Slots: `fire`, `equip`, `holster`, `mag_out`, `mag_in`, `mag_tap`, `bolt_pull`, `bolt_release`, `muzzle_twist`, `muzzle_on`, `muzzle_off`, `optic_on`, `optic_off`. `fps.onSound` reports each event even without a file.
+Slots: `fire`, `equip`, `holster`, `mag_out`, `mag_in`, `mag_tap`, `bolt_pull`, `bolt_release`, `muzzle_twist`, `muzzle_on`, `muzzle_off`, `optic_on`, `optic_off`, `grip_on`, `grip_off`. `fps.onSound` reports each event even without a file.
 
 ## For AI agents
 
