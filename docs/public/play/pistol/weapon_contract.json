@@ -226,62 +226,50 @@
     {
       "name": "muzzle_twist",
       "clip": "Muzzle_Off",
-      "frame": 28,
-      "time_s": 0.9
-    },
-    {
-      "name": "muzzle_twist",
-      "clip": "Muzzle_Off",
-      "frame": 56,
-      "time_s": 1.833
-    },
-    {
-      "name": "muzzle_twist",
-      "clip": "Muzzle_Off",
-      "frame": 84,
-      "time_s": 2.767
-    },
-    {
-      "name": "muzzle_off",
-      "clip": "Muzzle_Off",
-      "frame": 104,
-      "time_s": 3.433
-    },
-    {
-      "name": "muzzle_on",
-      "clip": "Muzzle_On",
-      "frame": 32,
-      "time_s": 1.033
-    },
-    {
-      "name": "muzzle_twist",
-      "clip": "Muzzle_On",
-      "frame": 40,
-      "time_s": 1.3
-    },
-    {
-      "name": "muzzle_twist",
-      "clip": "Muzzle_On",
-      "frame": 68,
-      "time_s": 2.233
-    },
-    {
-      "name": "muzzle_twist",
-      "clip": "Muzzle_On",
-      "frame": 96,
-      "time_s": 3.167
-    },
-    {
-      "name": "muzzle_off",
-      "clip": "Muzzle_Quick_Off",
       "frame": 26,
       "time_s": 0.833
     },
     {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_Off",
+      "frame": 48,
+      "time_s": 1.567
+    },
+    {
+      "name": "muzzle_off",
+      "clip": "Muzzle_Off",
+      "frame": 60,
+      "time_s": 1.967
+    },
+    {
+      "name": "muzzle_on",
+      "clip": "Muzzle_On",
+      "frame": 38,
+      "time_s": 1.233
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_On",
+      "frame": 42,
+      "time_s": 1.367
+    },
+    {
+      "name": "muzzle_twist",
+      "clip": "Muzzle_On",
+      "frame": 64,
+      "time_s": 2.1
+    },
+    {
+      "name": "muzzle_off",
+      "clip": "Muzzle_Quick_Off",
+      "frame": 27,
+      "time_s": 0.867
+    },
+    {
       "name": "muzzle_on",
       "clip": "Muzzle_Quick_On",
-      "frame": 36,
-      "time_s": 1.167
+      "frame": 41,
+      "time_s": 1.333
     },
     {
       "name": "optic_off",
@@ -292,8 +280,20 @@
     {
       "name": "optic_on",
       "clip": "Optic_On",
-      "frame": 54,
-      "time_s": 1.767
+      "frame": 61,
+      "time_s": 2.0
+    },
+    {
+      "name": "grip_off",
+      "clip": "Grip_Off",
+      "frame": 33,
+      "time_s": 1.067
+    },
+    {
+      "name": "grip_on",
+      "clip": "Grip_On",
+      "frame": 49,
+      "time_s": 1.6
     },
     {
       "name": "bolt_pull",
@@ -324,6 +324,96 @@
       "clip": "Pistol_Inspect",
       "frame": 90,
       "time_s": 2.967
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "AR_Malfunction2",
+      "frame": 27,
+      "time_s": 0.867
+    },
+    {
+      "name": "bolt_release",
+      "clip": "AR_Malfunction2",
+      "frame": 34,
+      "time_s": 1.1
+    },
+    {
+      "name": "mag_out",
+      "clip": "AR_Malfunction2",
+      "frame": 60,
+      "time_s": 1.967
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "AR_Malfunction2",
+      "frame": 93,
+      "time_s": 3.067
+    },
+    {
+      "name": "bolt_release",
+      "clip": "AR_Malfunction2",
+      "frame": 100,
+      "time_s": 3.3
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "AR_Malfunction2",
+      "frame": 113,
+      "time_s": 3.733
+    },
+    {
+      "name": "bolt_release",
+      "clip": "AR_Malfunction2",
+      "frame": 120,
+      "time_s": 3.967
+    },
+    {
+      "name": "mag_in",
+      "clip": "AR_Malfunction2",
+      "frame": 154,
+      "time_s": 5.1
+    },
+    {
+      "name": "mag_tap",
+      "clip": "AR_Malfunction2",
+      "frame": 166,
+      "time_s": 5.5
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "AR_Malfunction2",
+      "frame": 187,
+      "time_s": 6.2
+    },
+    {
+      "name": "bolt_release",
+      "clip": "AR_Malfunction2",
+      "frame": 194,
+      "time_s": 6.433
+    },
+    {
+      "name": "bolt_pull",
+      "clip": "SMG_Malfunction",
+      "frame": 21,
+      "time_s": 0.667
+    },
+    {
+      "name": "bolt_release",
+      "clip": "SMG_Malfunction",
+      "frame": 66,
+      "time_s": 2.167
+    },
+    {
+      "name": "mag_tap",
+      "clip": "SMG_Malfunction",
+      "frame": 88,
+      "time_s": 2.9
+    },
+    {
+      "name": "mag_tap",
+      "clip": "SMG_Malfunction",
+      "frame": 96,
+      "time_s": 3.167
     }
   ]
 }

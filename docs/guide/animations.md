@@ -1,28 +1,35 @@
 # Animations
 
-Card **4 Clips** plays all 17 clips on your weapon. They run at 30 fps and the weapon and arms always share the same clip name.
+Card **4 Clips** plays the clips on your weapon. There are 25, the menu shows those that suit the weapon. They run at 30 fps and the weapon and arms always share the same clip name.
 
 | Clip | Length | | Clip | Length |
 |---|---|---|---|---|
 | Idle | 2.0 s | | Fire_ADS | 0.6 s |
 | Walk | 1.1 s | | Equip | 0.8 s |
-| Sprint | 0.7 s | | Holster | 0.7 s |
-| Reload_Tactical | 2.4 s | | Inspect | 3.6 s |
-| Reload_Empty | 3.0 s | | Malfunction | 3.4 s |
-| Bolt_Pull | 1.0 s | | Muzzle_Off / Muzzle_On | 4.0 s |
+| Sprint | 0.8 s | | Holster | 0.7 s |
+| Reload_Tactical | 2.4 s | | Inspect | 3.7 s |
+| Reload_Empty | 3.0 s | | Malfunction | 3.5 s |
+| Bolt_Pull | 1.0 s | | Muzzle_Off / Muzzle_On | 3.2 s |
 | Fire | 0.6 s | | Optic_Off / Optic_On | 3.0 s |
-| ADS | 1.0 s | | | |
+| ADS | 1.0 s | | Muzzle_Quick_Off / _On | 2.2 s |
+| Stovepipe (pistol) | 3.2 s | | Grip_Off / Grip_On | 2.7 s |
+| Pistol_Inspect (pistol) | 4.0 s | | AR_Malfunction2 (long guns) | 6.9 s |
+| | | | SMG_Malfunction (long guns) | 4.1 s |
 
 <Clip name="reload_empty" caption="Reload_Empty: magazine out, magazine in, bolt" />
 <Clip name="muzzle_off" caption="Muzzle_Off: the hand unscrews the suppressor" />
 
 ## Fine tune the grip
 
-The four **stop at contact** buttons freeze the clip at the moment the hand touches the magazine, handle, suppressor or optic. Then adjust **Hand offset**, **Hand rotation** and the fingers.
+The **stop at contact** buttons freeze the clip at the moment the hand touches the magazine, handle, suppressor, optic or foregrip. Then adjust **Hand offset**, **Hand rotation** and the fingers.
 
 <Clip name="tune" caption="Setting how the hand holds the optic" />
 
 The change applies only around the contact, the rest of the clip stays as it was. **Reset** brings the default back.
+
+## Without the foregrip
+
+When you separate the foregrip, every clip gets a second version named `_Bare`, where the hand holds the handguard. The hold is fitted to your weapon and you can correct it in the same place. The Unity and Three.js controllers switch the versions for you.
 
 ## First person check
 

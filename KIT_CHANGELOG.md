@@ -1,3 +1,26 @@
+## 1.3.0 (2026-12-26)
+
+### New
+
+* add AR and SMG malfunction clips and fix see-through downloads
+* add elbow angle controls to hands contract, wizard, and API
+* add pistol slide rack, jam and inspect clips and a relaxed wrist button
+* **engines:** follow the recoil with shots and the dot, play the long gun malfunctions
+* **engines:** let every shot follow the recoil, add brass cases, bullet holes and the hold without the foregrip
+* **engines:** play the pistol clips and the case_out sound
+* fit optic and muzzle holds to the weapon and add quick muzzle removal
+* give actions weight and fit a hold of its own for a weapon without the foregrip
+* shots and the red dot follow the recoil of the weapon in three.js
+* Three.js and TypeScript first person controller
+* turn single finger joints and the palm in 3D and lay fingers on the weapon in one click
+
+### Fixed
+
+* **engines:** cycle the bolt on shots fired down the sights
+* **engines:** keep the muzzle at the end of the barrel after the suppressor comes off
+* **release:** ship the whole kit to itch.io, not only the add-on
+* **three:** measure skinned parts correctly and see through the optic while aiming
+
 ## 1.2.1 (2026-12-25)
 
 ### Fixed

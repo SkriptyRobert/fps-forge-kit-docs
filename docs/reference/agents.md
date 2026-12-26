@@ -1,6 +1,8 @@
 # AI agents
 
-An AI assistant with access to your Blender can set up a weapon with you. It uses the same functions as the buttons, so you can take over at any moment.
+Open the unzipped kit folder in your AI assistant. `AGENTS.md` gives it the rules and the code map, `.claude/skills` has ready tasks and `pipelines/README.md` the commands.
+
+An assistant with access to your Blender can set up a weapon with you. It uses the same functions as the buttons, so you can take over at any moment.
 
 ```python
 import bpy, json
@@ -14,11 +16,12 @@ forge("state")
 
 | Command | Purpose |
 |---|---|
-| `help`, `state` | List commands, read the whole setup |
+| `help`, `state` | List the 17 commands with parameters, read the whole setup |
 | `load`, `turn` | Load a model, change its axes |
 | `set_size`, `set_point` | Size and markers |
 | `cut`, `uncut`, `show_part` | Parts |
 | `play`, `set_hands`, `tune_grip` | Clips, fingers, look, hold |
+| `seat_fingers`, `pose_hand` | Lay the fingers on the weapon, turn single joints and the palm |
 | `preview`, `build`, `export` | Preview and export |
 
 Every reply has `ok`, `revision`, `next` and `errors` with a suggested fix. Lengths are in metres.

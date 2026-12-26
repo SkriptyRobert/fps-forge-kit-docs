@@ -40,8 +40,25 @@ If an arm turns out too stretched or too folded, the panel tells you which one a
 
 ## Fingers
 
-Open **Finger settings** under a hand. Start from a preset, then use **Palm grip / open** for the whole hand and the sliders for single fingers.
+1. Put the hand marker where the palm belongs and pick a preset in **Finger settings**.
+2. Under **Lay fingers on the weapon** click **Left hand** or **Right hand**. The fingers close until they touch the mesh.
+3. Correct single fingers with the sliders, or turn the joints as shown below.
 
 The right index finger can rest on the trigger, lie along the weapon, or follow the sliders.
 
 <Clip name="fingers" caption="Closing the fingers around the grip" />
+
+## Turn joints in 3D
+
+For a thumb or a finger that still sits wrong, click **Turn joints in 3D**.
+
+![Finger bones of a hand on a pistol with rotation rings on the selected joint](/media/pose.jpg)
+
+*Example model for demonstration: "Kimber 1911" by m.daneshyab, CC BY 4.0, cut and rigged with FPS Forge Kit. [Credits](/credits)*
+
+1. Click a finger bone and drag one of the coloured rings.
+2. The yellow bone at the wrist turns the whole palm, <kbd>G</kbd> moves it.
+3. **Left hand** and **Right hand** bring the other hand closer. **Reset selected joints** puts back what you selected.
+4. **Done** keeps the pose for every clip, **Cancel** drops it.
+
+Exact degrees for each joint are in **Finger settings**.

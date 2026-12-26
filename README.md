@@ -2,7 +2,7 @@
 
 **[Read the documentation](https://skriptyrobert.github.io/fps-forge-kit-docs/)**
 
-FPS Forge Kit is a Blender add-on that turns a static 3D weapon model into a first person weapon with hands, removable attachments and 17 baked clips, ready for Unity.
+FPS Forge Kit is a Blender add-on that turns a static 3D weapon model into a first person weapon with hands, removable attachments and 25 baked clips, ready for Unity and Three.js.
 
 ![A weapon prepared with FPS Forge Kit, running in Unity](docs/public/media/hero.jpg)
 
