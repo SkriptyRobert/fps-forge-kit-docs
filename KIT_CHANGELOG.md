@@ -1,3 +1,16 @@
+## 1.4.0 (2026-12-26)
+
+### New
+
+* **engines:** follow the handling style of the export and change it while the game runs
+* lock the hold without the foregrip, choose a handling style and pull the trigger
+* wrap the hand around the real shape of the optic and keep the wrist straight
+
+### Fixed
+
+* keep the shape of a bent elbow
+* keep the thumb beside the optic instead of closing it underneath
+
 ## 1.3.0 (2026-12-26)
 
 ### New
