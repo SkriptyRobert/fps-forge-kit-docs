@@ -1,3 +1,9 @@
+## [1.6.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.5.0...v1.6.0) (2026-12-26)
+
+### New
+
+* show the three demo weapons and the range recording on the home page ([6820cc8](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/6820cc8465696dd5b414bc9e1dd5c7ca2384cc3e))
+
 ## [1.5.0](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.4.1...v1.5.0) (2026-12-26)
 
 ### New
