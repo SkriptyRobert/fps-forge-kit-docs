@@ -29,16 +29,6 @@ features:
     details: Reloads, bolt pull, jam, inspect, sprint, attachments. One set fits every weapon you load.
     link: /guide/animations
   - title: Playable in Unity and Three.js
-    details: The Unity importer builds materials, animators and a player prefab, then checks the hands against Blender. For the browser there is a [TypeScript controller](/engines/threejs).
+    details: The Unity importer builds materials, animators and a player prefab, then checks the hands against Blender. For the browser there is a TypeScript controller.
     link: /engines/unity
 ---
-
-<div style="max-width:960px;margin:56px auto 0">
-
-## Play it in your browser
-
-A shooting range with three weapons made with the kit: a rifle, a submachine gun and a pistol. Mouse and keyboard, about 75 MB to download. <a href="/fps-forge-kit-docs/play/index.html" target="_self">Open the demo</a>.
-
-<Clip name="game_optic" caption="Taking the optic off and putting it back, recorded in Unity" />
-
-</div>
