@@ -1,3 +1,9 @@
+## 1.4.1 (2026-12-27)
+
+### Fixed
+
+* polish the packaged guides
+
 ## 1.4.0 (2026-12-26)
 
 ### New
