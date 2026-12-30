@@ -18,7 +18,7 @@ const weapons = [
     <div class="story">
       <ol>
         <li><strong>3 static models</strong><small>free from Sketchfab</small></li>
-        <li class="kit"><strong>FPS Forge Kit</strong><small>hands, parts, 25 clips</small></li>
+        <li class="kit"><strong>FPS Forge Kit</strong><small>hands, parts, 45 clips</small></li>
         <li><strong>3 playable weapons</strong><small>try them in the demo</small></li>
       </ol>
       <p>

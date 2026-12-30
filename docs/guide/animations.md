@@ -1,6 +1,6 @@
 # Animations
 
-Card **4 Clips** plays the clips on your weapon. There are 25, the menu shows those that suit the weapon. They run at 30 fps and the weapon and arms always share the same clip name.
+Card **4 Clips** plays the clips on your weapon. The menu shows those that suit it. They run at 30 fps and the weapon and arms always share the same clip name.
 
 | Clip | Length | | Clip | Length |
 |---|---|---|---|---|
@@ -19,6 +19,17 @@ Card **4 Clips** plays the clips on your weapon. There are 25, the menu shows th
 <Clip name="reload_empty" caption="Reload_Empty: magazine out, magazine in, bolt" />
 <Clip name="muzzle_off" caption="Muzzle_Off: the hand unscrews the suppressor" />
 <Clip name="optic_off" caption="Optic_Off: the hand takes the optic from above" />
+
+More sets of clips come with every weapon, or with the charging style you pick:
+
+| Set | Clips |
+|---|---|
+| Grenade | Frag_Ready, Frag_Throw, Frag_Toss |
+| Knife | Knife_Stab beside the weapon, or the knife in the hand: draw, guard, slash and back, thrust, two tricks, away |
+| First aid | Heal_Wrap, Heal_Inject |
+| Pump | Pump, Shell_Start, Shell_Insert, Shell_End |
+| Turning bolt | Bolt_Cycle |
+| Loaded from the front | Front_Load |
 
 `Muzzle_Quick_Off` and `Muzzle_Quick_On` pull the device off instead of unscrewing it. The controllers pick them for devices shorter than 9 cm, or as you set [Muzzle Removal](/engines/tuning#values).
 
@@ -64,6 +75,18 @@ The add-on only proposes this hold. You decide how it looks, in **Hold without t
 
 <Clip name="grip_off" caption="Grip_Off: the foregrip comes off and the hand returns to the handguard" />
 <Clip name="game_bare" caption="Reload without the foregrip in the demo range" />
+
+## Knife and grenade
+
+Models of both are included. To use your own, open the fold with the grenade and the knife on card 4:
+
+1. **Model** loads a GLB, FBX or OBJ. Size and direction are set for you, the turn buttons correct them.
+2. **Hold** closes the fingers around the model. Open the palm, move single fingers and the thumb, or shift and turn the thing in the hand.
+3. **Lock** saves the hold. Nothing computes it again. If you change the model later, the panel warns you.
+
+If the pin of your grenade is an object of its own, name it `pin` or `ring` and the other hand pulls it.
+
+The export carries the models in `held.glb` and `held.fbx` and the controllers use them.
 
 ## First person check
 

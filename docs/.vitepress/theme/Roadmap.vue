@@ -7,29 +7,31 @@ const picked = ref<Area | null>(null)
 
 // Order inside a stop is the order of work. No dates here on purpose.
 const stops: { state: string; name: string; about: string; items: [Area, string, string][] }[] = [
-  { state: 'done', name: 'Shipped', about: 'Versions 1.0 to 1.3', items: [
+  { state: 'done', name: 'Shipped', about: 'Versions 1.0 to 1.4', items: [
     ['Blender', 'Wizard with live cuts', 'Five cards from a static model to an export, every cut can be undone.'],
     ['Hands', 'Hands with a look', 'Male and female, gloves, sleeves, tattoos and skin tones.'],
     ['Animation', '25 clips with weight', 'Reloads, jams, inspects and attachments, fitted to your weapon.'],
+    ['Animation', 'Handling styles', 'Tactical, Heavy, Arcade, Shaky or your own numbers, so two games do not move alike.'],
+    ['Hands', 'Hold without the foregrip', 'Tune it, lock it and nothing computes it again.'],
     ['Engines', 'Unity and Three.js controllers', 'Recoil, sway, sounds and attachments work after the import.'],
     ['AI agents', 'Commands for agents', 'An assistant sets up a weapon with you in your open Blender.']
   ] },
-  { state: 'now', name: 'New in 1.4', about: 'You are here', items: [
-    ['Animation', 'Handling styles', 'Tactical, Heavy, Arcade, Shaky or your own numbers, so two games do not move alike.'],
-    ['Hands', 'Hold without the foregrip', 'Tune it, lock it and nothing computes it again.'],
-    ['Animation', 'Finger on the trigger', 'A finger resting along the weapon goes to the trigger for the shot.'],
-    ['Hands', 'Better elbows', 'A bent elbow keeps its shape.'],
-    ['Engines', 'Styles in the game', 'Change the handling style while the game runs.']
+  { state: 'now', name: 'New in 1.5', about: 'You are here', items: [
+    ['Animation', 'Knife and grenade', 'Cuts, thrusts, tricks and throws beside any weapon, with models included.'],
+    ['Blender', 'Your own knife and grenade', 'Load a model, set the hold with sliders and lock it.'],
+    ['Animation', 'Pump and bolt action', 'Shotguns loaded shell by shell, rifles with a bolt handle, launchers loaded from the front.'],
+    ['Hands', 'New gloves and wrist gear', 'Detailed gloves, field sleeves, watch, compass and paracord.'],
+    ['Engines', 'Close camera, scopes and parts', 'Hands close to the eye, a picture inside the scope and several optics to swap. Three.js first.']
   ] },
   { state: 'next', name: 'Next', about: 'What we want to do first', items: [
-    ['Animation', 'Pump and bolt action', 'Shotguns loaded shell by shell and rifles with a bolt handle.'],
+    ['Engines', 'Scopes and parts in Unity', 'What the Three.js controller can do with optics, in Unity too.'],
     ['Blender', 'Library of holds', 'Save a hold or a style and use it on another weapon.'],
     ['Hands', 'More support holds', 'Angled grip, hand stop and thumb over the barrel in one click.'],
     ['Engines', 'Godot out of experimental', 'The controller tested in the engine, with all attachments.'],
     ['AI agents', 'Agents that see the grip', 'Close pictures of both hands with every answer.']
   ] },
   { state: 'later', name: 'Later', about: 'Ideas we like', items: [
-    ['Animation', 'Revolvers, knives and grenades', 'New sets of clips for weapons without a magazine.'],
+    ['Animation', 'Revolvers', 'A set of clips for a weapon with a cylinder.'],
     ['Engines', 'Unreal Engine', 'An importer and a controller like the one for Unity.'],
     ['Hands', 'Left handed players', 'The same weapon held the other way round.'],
     ['Engines', 'Third person', 'The clips on a full body character.']

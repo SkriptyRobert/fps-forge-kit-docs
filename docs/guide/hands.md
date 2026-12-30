@@ -10,8 +10,9 @@ Open **Hand look** on card **2 Grip**. Changes show immediately.
 | Skin tone | Five tones from pale to dark |
 | Hair | None, light, heavy |
 | Tattoo | None, ornament, compass and contours, your own PNG |
-| Gloves | None, tactical, fingerless |
-| Sleeves | None, three-quarter, long |
+| Gloves | None, tactical, fingerless, detailed operator gloves |
+| Sleeves | None, three-quarter, long, field shirt long or rolled up |
+| Wrist | Watch, compass or paracord for each arm, on the outer or the inner side |
 | Fabric | Several colours, denim and camouflage |
 
 ## Bent elbows
