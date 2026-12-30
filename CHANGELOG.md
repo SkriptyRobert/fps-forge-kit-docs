@@ -1,3 +1,10 @@
+## [1.11.2](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.11.1...v1.11.2) (2026-12-30)
+
+### Documentation
+
+* describe own grenade and knife, scopes, swappable parts and the new roadmap ([27bb768](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/27bb7686bdea88050af9025e997a374491a8347e))
+* kit changelog 1.5.0 ([1dd06dd](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/1dd06dd4cd6d0d415c460d7e755b930e9d85194f))
+
 ## [1.11.1](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.11.0...v1.11.1) (2026-12-27)
 
 ### Documentation
