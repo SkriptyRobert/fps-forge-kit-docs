@@ -1,3 +1,9 @@
+## [1.11.3](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.11.2...v1.11.3) (2026-12-30)
+
+### Documentation
+
+* say how the knife and the grenade work in a game ([0a4b85d](https://github.com/SkriptyRobert/fps-forge-kit-docs/commit/0a4b85d9efc7a7789731404283d56b4c9eaa76ac))
+
 ## [1.11.2](https://github.com/SkriptyRobert/fps-forge-kit-docs/compare/v1.11.1...v1.11.2) (2026-12-30)
 
 ### Documentation
