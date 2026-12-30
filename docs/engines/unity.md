@@ -26,6 +26,8 @@ Everything lands in `Assets/ForgeWeapons/<asset_id>`.
 | Left mouse | Fire | H | Holster |
 | Right mouse | Aim | X | Auto or semi |
 | 1, 2, 3 | Optic, muzzle, foregrip | N | Second malfunction, a stuck case on a pistol |
+| G | Grenade: hold and let go, a short tap tosses it | F | Quick stab with the knife |
+| 4 | Knife: left cuts, right thrusts, T is a trick | J, K | Bandage, injection |
 | Esc | Free the cursor | | |
 
 ## Attachments

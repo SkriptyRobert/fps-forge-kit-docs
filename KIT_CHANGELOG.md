@@ -1,3 +1,32 @@
+## 1.5.0 (2026-12-30)
+
+### New
+
+* add detailed gloves, field sleeves, wrist gear and weathered skin
+* add knife, bandage and injection clips
+* add pump, turning bolt, front loading and grenade clips
+* bring your own grenade and knife, with a hold you can tune and lock
+* **engines:** add knife control and the exported grenade and knife to Unity and Godot
+* hold the knife in a saber grip and let it fly in the spin
+* play the aid clips and change weapons at run time in Unity
+* **three:** add knife control, close camera, scope picture and parts to choose from
+* **unity:** let a game leave out the start of the clip Equip
+* work a bolt handle on the right side with the firing hand
+
+### Fixed
+
+* **engines:** steady rate of fire in Three.js and Godot as well
+* leave out clips for parts the weapon does not have
+* ship the models of the grenade and the knife
+* throw the knife lower and quicker, so it keeps away from the eyes
+* **unity:** a person or a loose body in front of the player no longer lifts the weapon
+* **unity:** keep the sights in line after a change of weapons while leaning or aiming
+* **unity:** rate of fire no longer depends on the frame rate
+
+### Faster
+
+* **unity:** measure attachments without copying their meshes
+
 ## 1.4.1 (2026-12-27)
 
 ### Fixed

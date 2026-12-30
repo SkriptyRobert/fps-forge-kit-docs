@@ -35,6 +35,14 @@ The same approved build can be exported in another [handling style](/guide/anima
 & $py $cli export --source local/rifle.glb --anchors out/rifle/prep/anchors.json --build out/rifle/build --approval <review_id> --handling HEAVY --clips-only --out out/rifle/heavy
 ```
 
+## Your own grenade or knife
+
+`held` sizes the model and lays it into the hand. Put the file it writes beside `anchors.json`, then build and look at the preview again.
+
+```powershell
+& $py $cli held --source local/grenade.glb --thing frag --out out/rifle/frag
+```
+
 ## Results and options
 
 Each command prints one line of JSON and returns 0 for PASS or 1 for FAIL.
@@ -47,4 +55,6 @@ Each command prints one line of JSON and returns 0 for PASS or 1 for FAIL.
 | `--static-copy` | Drop the rig of the source on the copy |
 | `--handling` | STANDARD, TACTICAL, HEAVY, ARCADE or SHAKY for this export |
 | `--clips-only` | Export bones and clips without meshes |
+| `--thing` | frag or knife, for `held` |
+| `--frag-model`, `--knife-model` | Your model, if it is not beside `anchors.json` |
 | `--blender` | Path to Blender if it is not found |

@@ -6,7 +6,7 @@ The kit includes a ready first person controller for the browser in `engines/thr
 
 *Example models for demonstration, CC BY 4.0, cut and rigged with FPS Forge Kit. [Credits](/credits)*
 
-[Try the Three.js demo in your browser](https://bertsoftware.itch.io/fps-forge-kit-demo). Press <kbd>F</kbd> to change the weapon, <kbd>G</kbd> to change the handling style and <kbd>P</kbd> to watch the showcase.
+[Try the Three.js demo in your browser](https://bertsoftware.itch.io/fps-forge-kit-demo). Press <kbd>F</kbd> to change the weapon, <kbd>Tab</kbd> to pick weapons, optics, suppressors and grips, <kbd>L</kbd> to change the handling style and <kbd>P</kbd> to watch the showcase.
 
 <Clip name="game_grip" caption="Key 3: foregrip off and on" />
 <Clip name="game_jam" caption="Key N on the pistol: a stuck case" />
@@ -31,6 +31,9 @@ Open the printed address and click to play.
 - Aiming through the sight, sway, bob and pulling back at walls
 - Tactical and empty reload, inspect, bolt pull, malfunction and holster
 - Optic, muzzle device and foregrip come off and on
+- Knife, grenade, bandage and injection, pump and turning bolt
+- Several optics, muzzle devices and grips to swap in the game
+- Scopes that enlarge only the picture in their glass
 - Sound events at the exact frame of each action
 
 ## Keys
@@ -42,7 +45,9 @@ Open the printed address and click to play.
 | Q, E | lean | T, V, B | inspect, bolt, jam |
 | Wheel | walking speed | H | holster |
 | Mouse left, right | fire, aim | 1, 2, 3 | optic, muzzle, grip |
-| N | second malfunction, a stuck case on a pistol | | |
+| N | second malfunction, a stuck case on a pistol | G | grenade: hold and let go, a short tap tosses it |
+| 4 | knife: left cuts, right thrusts, T is a trick | F | quick stab |
+| J, K | bandage, injection | | |
 
 ## Use it in your game
 
@@ -73,6 +78,25 @@ await fps.restyle('/weapon/styles/HEAVY')   // clips exported in that style
 ```
 
 The second line needs a small extra export with bones only, about 1 MB. [Command line](/reference/cli#another-handling-style) makes it. The change waits until the hands are free, so you can call it in the middle of a reload.
+
+## Close camera and scopes
+
+```ts
+settings: { handsFov: 49, eyeRelief: 0.19 }  // hands and sights close to the eye
+fps.view.picture(renderer, scene)            // every frame before rendering: the picture in a scope
+```
+
+## Several optics, muzzles and grips
+
+```ts
+fps.attachments.offer('optic', [
+  { name: 'RED DOT', object: dot },
+  { name: 'SCOPE 4X', object: scope, zoom: 4, reticle: 'cross' },
+])
+fps.choose('optic', 1)
+```
+
+The keys 1, 2 and 3 then go through what you offered. The README in `engines/three` says where the meshes belong.
 
 ## Add sounds
 
