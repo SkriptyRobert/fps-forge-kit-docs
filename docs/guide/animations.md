@@ -86,7 +86,7 @@ Models of both are included. To use your own, open the fold with the grenade and
 
 If the pin of your grenade is an object of its own, name it `pin` or `ring` and the other hand pulls it.
 
-The export carries the models in `held.glb` and `held.fbx` and the controllers use them.
+The export carries the models in `held.glb` and `held.fbx` and the controllers use them. The clips end with the throw: flight, blast and damage belong to your game.
 
 ## First person check
 
