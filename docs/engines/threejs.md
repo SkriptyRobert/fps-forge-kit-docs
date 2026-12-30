@@ -70,6 +70,22 @@ fps.onShot = (hit, ray) => {}   // your damage and effects, ray is the path of t
 fps.update(delta)
 ```
 
+## Knife and grenade
+
+Press <kbd>4</kbd> to draw the knife and again to put it away. Hold <kbd>G</kbd> and let go to throw a grenade.
+
+The controller plays the hands. What the blade and the blast do is up to your game:
+
+```ts
+fps.onThrow = (position, velocity, toss) => {
+  const grenade = fps.carry.copy('frag')   // the model from your export
+  // add it to the scene, move it, and blow it up when the fuse is over
+}
+fps.onSound = name => { if (name === 'knife_hit') { /* the blade lands now */ } }
+```
+
+Without `onThrow` the grenade flies off and disappears without a blast. In the [demo range](https://bertsoftware.itch.io/fps-forge-kit-demo) it bounces, explodes and knocks the targets over.
+
 ## Change the handling style
 
 ```ts
